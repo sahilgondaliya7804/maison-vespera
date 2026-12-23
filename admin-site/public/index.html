@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="gold">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vespera Command Center — Executive Admin Portal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/admin.css" />
+</head>
+<body>
+  <!-- ==================== 2-STEP ZERO-TRUST AUTH GATE ==================== -->
+  <div id="authGate" class="auth-gate">
+    <div class="auth-bg-grid"></div>
+    <div class="auth-orb auth-orb-1"></div>
+    <div class="auth-orb auth-orb-2"></div>
+
+    <div class="auth-card">
+      <div class="auth-brand">
+        <div class="brand-crest">V</div>
+        <div>
+          <div class="brand-name">VESPERA COMMAND</div>
+          <div class="brand-sub">EXECUTIVE ENTERPRISE PORTAL · ISOLATED ORIGIN</div>
+        </div>
+      </div>
+
+      <div class="auth-security-strip">
+        <span class="sec-dot"></span>
+        <span>ZERO-TRUST 2FA · HS256 SCOPED JWT · AUDIT LOGGED</span>
+      </div>
+
+      <!-- STEP 1: Credentials -->
+      <form id="loginStep1" class="auth-form" autocomplete="off">
+        <div class="step-header">
+          <span class="step-pill">STEP 1 OF 2</span>
+          <h1>Executive Sign In</h1>
+          <p>Authorized Atelier Directors only. All access attempts are logged and rate-limited.</p>
+        </div>
+
+        <label class="field">
+          <span>Executive Email</span>
+          <input type="email" id="loginEmail" placeholder="atelier@vespera.luxury" required />
+        </label>
+
+        <label class="field">
+          <span>Master Password</span>
+          <div class="input-with-btn">
+            <input type="password" id="loginPassword" placeholder="Enter password" required />
+            <button type="button" id="togglePwBtn" class="ghost-inline-btn" aria-label="Show password">Show</button>
+          </div>
+        </label>
+
+        <div id="loginError" class="auth-error hidden"></div>
+
+        <button type="submit" id="loginSubmitBtn" class="btn-primary w-full">
+          Verify Credentials &rarr;
+        </button>
+
+        <div class="auth-footer-meta">
+          <span>Storefront stays isolated at <a href="http://localhost:8000" target="_blank" rel="noopener">localhost:8000</a></span>
+          <span>5 attempts &rarr; 15 min lockout</span>
+        </div>
+      </form>
+
+      <!-- STEP 2: 6-digit MFA PIN -->
+      <form id="loginStep2" class="auth-form hidden" autocomplete="off">
+        <div class="step-header">
+          <span class="step-pill step-pill-emerald">STEP 2 OF 2 · MFA REQUIRED</span>
+          <h1>Security Passcode</h1>
+          <p id="mfaPromptText">Welcome back. Enter your 6-digit Executive Security PIN to issue an 8-hour command session.</p>
+        </div>
+
+        <div class="pin-row" id="pinRow">
+          <input type="text" maxlength="1" inputmode="numeric" class="pin-box" aria-label="PIN digit 1" />
+          <input type="text" maxlength="1" inputmode="numeric" class="pin-box" aria-label="PIN digit 2" />
+          <input type="text" maxlength="1" inputmode="numeric" class="pin-box" aria-label="PIN digit 3" />
+          <input type="text" maxlength="1" inputmode="numeric" class="pin-box" aria-label="PIN digit 4" />
+          <input type="text" maxlength="1" inputmode="numeric" class="pin-box" aria-label="PIN digit 5" />
+          <input type="text" maxlength="1" inputmode="numeric" class="pin-box" aria-label="PIN digit 6" />
+        </div>
+
+        <div id="mfaError" class="auth-error hidden"></div>
+
+        <button type="submit" id="mfaSubmitBtn" class="btn-primary w-full">
+          Unlock Command Center
+        </button>
+
+        <button type="button" id="mfaBackBtn" class="btn-ghost w-full">
+          &larr; Use Different Account
+        </button>
+      </form>
+
+      <div class="auth-attribution">
+        Maison Vespera · Ahmedabad Flagship · Developed by Sahil Gondaliya
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== MAIN EXECUTIVE SHELL ==================== -->
+  <div id="appShell" class="app-shell hidden">
+    <!-- Left Navigation Rail -->
+    <aside id="sidebar" class="sidebar">
+      <div class="sidebar-brand">
+        <div class="brand-crest sm">V</div>
+        <div class="brand-copy">
+          <div class="brand-name">VESPERA</div>
+          <div class="brand-sub">COMMAND CENTER</div>
+        </div>
+        <button id="sidebarCloseBtn" class="icon-btn mobile-only" aria-label="Close navigation">&times;</button>
+      </div>
+
+      <nav class="sidebar-nav" id="sidebarNav">
+        <div class="nav-group-label">Global Command</div>
+        <button class="nav-item active" data-view="overview">
+          <svg viewBox="0 0 24 24"><path d="M3 13h8V3H3v10zm0 8h8v-6H3v6zm10 0h8V11h-8v10zm0-18v6h8V3h-8z"/></svg>
+          <span>Executive Overview</span>
+        </button>
+        <button class="nav-item" data-view="warroom">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2a10 10 0 0110 10M12 6a6 6 0 016 6M2 12a10 10 0 0110-10" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          <span>Live War Room</span>
+          <span class="nav-badge live-pulse">LIVE</span>
+        </button>
+        <button class="nav-item" data-view="copilot">
+          <svg viewBox="0 0 24 24"><path d="M12 2l2.4 6.6L21 11l-6.6 2.4L12 20l-2.4-6.6L3 11l6.6-2.4L12 2z"/></svg>
+          <span>AI Co-Pilot</span>
+          <span class="nav-badge warn" id="navBadgeAnomalies">0</span>
+        </button>
+        <button class="nav-item" data-view="analytics">
+          <svg viewBox="0 0 24 24"><path d="M5 9.2h3V19H5V9.2zM10.6 5h2.8v14h-2.8V5zm5.6 8H19v6h-2.8v-6z"/></svg>
+          <span>Financial Analytics</span>
+        </button>
+
+        <div class="nav-group-label">Multi-Region &amp; OMS</div>
+        <button class="nav-item" data-view="regions">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 12h18M12 3a15 15 0 010 18M12 3a15 15 0 000 18" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+          <span>Regions &amp; GST/VAT</span>
+        </button>
+        <button class="nav-item" data-view="oms">
+          <svg viewBox="0 0 24 24"><path d="M3 9l9-6 9 6v11a1 1 0 01-1 1h-5v-7h-6v7H4a1 1 0 01-1-1V9z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+          <span>Smart OMS &amp; Hubs</span>
+        </button>
+        <button class="nav-item" data-view="orders">
+          <svg viewBox="0 0 24 24"><path d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+          <span>Orders &amp; Fulfillment</span>
+          <span class="nav-badge" id="navBadgeOrders">0</span>
+        </button>
+        <button class="nav-item" data-view="pim">
+          <svg viewBox="0 0 24 24"><path d="M4 5h6v6H4V5zm10 0h6v6h-6V5zM4 15h6v4H4v-4zm10 0h6v4h-6v-4z" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+          <span>Enterprise PIM Bulk</span>
+        </button>
+        <button class="nav-item" data-view="products">
+          <svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="8" cy="6" r="2"/><circle cx="15" cy="12" r="2"/><circle cx="10" cy="18" r="2"/></svg>
+          <span>Products &amp; Inventory</span>
+          <span class="nav-badge warn" id="navBadgeLowStock">0</span>
+        </button>
+        <button class="nav-item" data-view="taxonomy">
+          <svg viewBox="0 0 24 24"><path d="M3 7a2 2 0 012-2h5l2 2h7a2 2 0 012 2v8a2 2 0 01-2 2H5a2 2 0 01-2-2V7z" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+          <span>Taxonomy &amp; Salons</span>
+        </button>
+
+        <div class="nav-group-label">Finance &amp; Growth</div>
+        <button class="nav-item" data-view="reconciliation">
+          <svg viewBox="0 0 24 24"><path d="M4 7h16v10H4V7zm3 5h4m4 0h2M7 15h10" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          <span>Reconciliation</span>
+        </button>
+        <button class="nav-item" data-view="customers">
+          <svg viewBox="0 0 24 24"><path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5s-3 1.34-3 3 1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z"/></svg>
+          <span>Client CRM &amp; RBAC</span>
+        </button>
+        <button class="nav-item" data-view="marketing">
+          <svg viewBox="0 0 24 24"><path d="M21 10H3m18 0v8a2 2 0 01-2 2H5a2 2 0 01-2-2v-8m18 0l-2-6H5l-2 6m9 4v4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          <span>Coupons &amp; Waitlist</span>
+        </button>
+        <button class="nav-item" data-view="emails">
+          <svg viewBox="0 0 24 24"><path d="M4 6h16a1 1 0 011 1v10a1 1 0 01-1 1H4a1 1 0 01-1-1V7a1 1 0 011-1zm0 1l8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+          <span>Mail Dispatch Log</span>
+        </button>
+
+        <div class="nav-group-label">Autonomous Governance</div>
+        <button class="nav-item" data-view="profile">
+          <svg viewBox="0 0 24 24"><path d="M12 12a4.5 4.5 0 100-9 4.5 4.5 0 000 9zm0 2c-4.4 0-8 2.2-8 5v2h16v-2c0-2.8-3.6-5-8-5z"/></svg>
+          <span>Admin Profile</span>
+        </button>
+        <button class="nav-item" data-view="workflows">
+          <svg viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 10-12h-7l0-8z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+          <span>Workflow Triggers</span>
+        </button>
+        <button class="nav-item" data-view="snapshots">
+          <svg viewBox="0 0 24 24"><path d="M3 12a9 9 0 103-6.7L3 8m0-5v5h5m4-1v5l3 2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span>Rollback Sandbox</span>
+        </button>
+        <button class="nav-item" data-view="security">
+          <svg viewBox="0 0 24 24"><path d="M12 3l8 4v6c0 4.8-3.4 8.2-8 9-4.6-.8-8-4.2-8-9V7l8-4zm-1 12l5-5-1.4-1.4L11 12.2 9.4 10.6 8 12l3 3z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+          <span>Security &amp; Audit Logs</span>
+        </button>
+        <button class="nav-item" data-view="settings">
+          <svg viewBox="0 0 24 24"><path d="M12 15.5a3.5 3.5 0 100-7 3.5 3.5 0 000 7zm7.4-2.5a7.7 7.7 0 000-2l2-1.5-2-3.5-2.4 1a7.4 7.4 0 00-1.7-1L15 3h-6l-.3 2.5a7.4 7.4 0 00-1.7 1l-2.4-1-2 3.5 2 1.5a7.7 7.7 0 000 2l-2 1.5 2 3.5 2.4-1a7.4 7.4 0 001.7 1L9 21h6l.3-2.5a7.4 7.4 0 001.7-1l2.4 1 2-3.5-2-1.5z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+          <span>Console Settings</span>
+        </button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <a href="http://localhost:8000" target="_blank" rel="noopener" class="storefront-link">
+          <span>Open Live Storefront</span>
+          <span>&#8599;</span>
+        </a>
+        <div class="operator-card" id="operatorCardBtn" style="cursor:pointer" title="Open Admin Profile">
+          <div class="operator-avatar" id="operatorAvatar">SG</div>
+          <div class="operator-meta">
+            <div class="operator-name" id="operatorName">Sahil Gondaliya</div>
+            <div class="operator-role" id="operatorRole">Atelier Director</div>
+          </div>
+          <button id="logoutBtn" class="icon-btn danger" title="Lock & Sign Out" aria-label="Sign Out">
+            <svg viewBox="0 0 24 24" width="16" height="16"><path d="M16 17l5-5-5-5M21 12H9m4 8H5a2 2 0 01-2-2V6a2 2 0 012-2h8" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <div class="workspace">
+      <!-- Top Command Bar -->
+      <header class="topbar">
+        <div class="topbar-left">
+          <button id="mobileMenuBtn" class="icon-btn mobile-only" aria-label="Open navigation">
+            <svg viewBox="0 0 24 24" width="20" height="20"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          </button>
+          <div>
+            <div class="topbar-crumb" id="topbarCrumb">COMMAND / EXECUTIVE OVERVIEW</div>
+            <h2 class="topbar-title" id="topbarTitle">Executive Overview</h2>
+          </div>
+        </div>
+
+        <div class="topbar-right">
+          <button id="openCmdBtn" class="cmd-trigger" title="Command Palette (Ctrl+K)">
+            <svg viewBox="0 0 24 24" width="15" height="15"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M20 20l-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            <span>Quick jump...</span>
+            <kbd>Ctrl+K</kbd>
+          </button>
+
+          <select id="regionSelect" class="topbar-select" aria-label="Active Region">
+            <option value="ALL">ALL REGIONS</option>
+            <option value="IN">IN · GST 18%</option>
+            <option value="EU">EU · VAT 22%</option>
+            <option value="UK">UK · VAT 20%</option>
+            <option value="AE">AE · VAT 5%</option>
+            <option value="US">US · TAX 8.9%</option>
+          </select>
+
+          <select id="currencySelect" class="topbar-select" aria-label="Display Currency">
+            <option value="INR">INR ₹</option>
+            <option value="USD">USD $</option>
+            <option value="EUR">EUR €</option>
+            <option value="GBP">GBP £</option>
+            <option value="AED">AED</option>
+          </select>
+
+          <button id="copilotFabBtn" class="copilot-btn" title="Open AI Co-Pilot (Ctrl+J)">
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 2l2.4 6.6L21 11l-6.6 2.4L12 20l-2.4-6.6L3 11l6.6-2.4L12 2z"/></svg>
+            <span>Co-Pilot</span>
+          </button>
+
+          <div class="session-pill" id="sessionPill" title="Active admin-portal JWT countdown">
+            <span class="sec-dot"></span>
+            <span id="sessionTimer">--:--</span>
+          </div>
+
+          <button id="refreshBtn" class="icon-btn" title="Refresh live data" aria-label="Refresh">
+            <svg viewBox="0 0 24 24" width="17" height="17"><path d="M21 12a9 9 0 11-2.64-6.36L21 8m0-5v5h-5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+        </div>
+      </header>
+
+      <!-- View Canvas -->
+      <main id="viewContainer" class="view-container">
+        <div class="loading-state">Initializing encrypted command telemetry...</div>
+      </main>
+    </div>
+  </div>
+
+  <!-- ==================== SLIDE-OVER DRAWER ==================== -->
+  <div id="drawerBackdrop" class="backdrop hidden"></div>
+  <aside id="drawerPanel" class="drawer hidden" aria-modal="true" role="dialog">
+    <div class="drawer-head">
+      <h3 id="drawerTitle">Inspector</h3>
+      <button id="drawerCloseBtn" class="icon-btn" aria-label="Close drawer">&times;</button>
+    </div>
+    <div id="drawerBody" class="drawer-body"></div>
+  </aside>
+
+  <!-- ==================== MODAL DIALOG ==================== -->
+  <div id="modalBackdrop" class="backdrop hidden"></div>
+  <div id="modalPanel" class="modal hidden" aria-modal="true" role="dialog">
+    <div class="modal-head">
+      <h3 id="modalTitle">Action</h3>
+      <button id="modalCloseBtn" class="icon-btn" aria-label="Close modal">&times;</button>
+    </div>
+    <div id="modalBody" class="modal-body"></div>
+  </div>
+
+  <!-- ==================== CTRL+K COMMAND PALETTE ==================== -->
+  <div id="cmdBackdrop" class="backdrop hidden"></div>
+  <div id="cmdPalette" class="cmd-palette hidden" role="dialog" aria-modal="true">
+    <input type="text" id="cmdInput" placeholder="Type a module, product, order #, customer, or action..." autocomplete="off" />
+    <div id="cmdResults" class="cmd-results"></div>
+  </div>
+
+  <!-- ==================== TOAST CONTAINER ==================== -->
+  <div id="toastStack" class="toast-stack"></div>
+
+  <script src="/charts.js"></script>
+  <script src="/enterprise.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>

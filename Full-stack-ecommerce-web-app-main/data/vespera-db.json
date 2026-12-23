@@ -1,0 +1,2824 @@
+{
+  "users": [
+    {
+      "_id": "usr_vespera_client_01",
+      "name": "Elena Vance",
+      "email": "client@vespera.luxury",
+      "passwordHash": "0bbba489bcfaaa46e93a371a6ce4f619:4c2a5bea01c533f43b1d8f907ff6d014c0d13fc276c9f1deb064dcfa133d13dca97cf13f8e35d4eb66866850135d4b002f5e7e73fb40b0fb7fefc8b197fc04b4",
+      "role": "subscriber",
+      "tier": "Noir Privé Member",
+      "phone": "+1 (212) 555-0194",
+      "address": {
+        "name": "Elena Vance",
+        "email": "client@vespera.luxury",
+        "number": "+1 212 555 0194",
+        "address1": "740 Park Avenue, Suite 14B",
+        "address2": "Upper East Side",
+        "city": "New York",
+        "state": "NY",
+        "zipcode": "10021",
+        "country": "United States"
+      },
+      "wishlist": [
+        "prd_vespera_01",
+        "prd_vespera_03"
+      ],
+      "createdAt": "2026-09-24T06:30:29.630Z",
+      "updatedAt": "2026-12-21T06:30:29.630Z",
+      "savedAddresses": [
+        {
+          "_id": "addr_ahm_01",
+          "label": "Bodakdev Residence",
+          "name": "Elena Vance",
+          "email": "client@vespera.luxury",
+          "number": "+91 98252 65692",
+          "address1": "Sindhu Bhavan Marg, Bodakdev",
+          "address2": "Satellite Residences, Tower A",
+          "city": "Ahmedabad",
+          "state": "Gujarat",
+          "zipcode": "380054",
+          "country": "India",
+          "isDefault": true
+        },
+        {
+          "_id": "addr_ahm_02",
+          "label": "Navrangpura Studio",
+          "name": "Elena Vance",
+          "email": "client@vespera.luxury",
+          "number": "+91 98252 65692",
+          "address1": "CG Road, Navrangpura",
+          "address2": "Heritage Business Suites, 4th Floor",
+          "city": "Ahmedabad",
+          "state": "Gujarat",
+          "zipcode": "380009",
+          "country": "India",
+          "isDefault": false
+        }
+      ],
+      "savedPaymentMethods": [
+        {
+          "_id": "pm_upi_01",
+          "kind": "upi",
+          "label": "Primary Google Pay UPI",
+          "upiId": "9825265692@upi",
+          "provider": "Google Pay",
+          "isDefault": true
+        },
+        {
+          "_id": "pm_wallet_01",
+          "kind": "wallet",
+          "label": "Vespera Privé Wallet",
+          "walletName": "PhonePe / Paytm Wallet",
+          "handle": "+91 98252 65692",
+          "balanceUsd": 1250,
+          "isDefault": false
+        },
+        {
+          "_id": "pm_card_01",
+          "kind": "card",
+          "label": "Centurion Black Vault",
+          "brand": "Visa Infinite",
+          "last4": "4242",
+          "expiry": "09/29",
+          "holder": "ELENA VANCE",
+          "isDefault": false
+        }
+      ]
+    },
+    {
+      "_id": "usr_vespera_admin_01",
+      "name": "Sahil Gondaliya",
+      "email": "atelier@vespera.luxury",
+      "passwordHash": "8cf273d6f9249a578d4c06d3d5b17174:e0cd688d43635279f86dd2c78248b989b86af6c30f36faca1e5027e90c54c7d35fe4538df514663335b8172bb86fb9238a4426947a60792142cd1094363ce784",
+      "role": "admin",
+      "tier": "Atelier Director",
+      "phone": "+91 98252 65692",
+      "address": {
+        "name": "Sahil Gondaliya",
+        "email": "atelier@vespera.luxury",
+        "number": "+91 98252 65692",
+        "address1": "Sindhu Bhavan Marg, Bodakdev",
+        "address2": "Maison Vespera Flagship Atelier",
+        "city": "Ahmedabad",
+        "state": "Gujarat",
+        "zipcode": "380054",
+        "country": "India"
+      },
+      "wishlist": [],
+      "createdAt": "2026-08-25T06:30:29.630Z",
+      "updatedAt": "2026-12-23T09:16:01.002Z",
+      "savedAddresses": [
+        {
+          "_id": "addr_admin_01",
+          "label": "Ahmedabad Flagship Salon",
+          "name": "Sahil Gondaliya",
+          "email": "atelier@vespera.luxury",
+          "number": "+91 98252 65692",
+          "address1": "Sindhu Bhavan Marg, Bodakdev",
+          "address2": "Maison Vespera Flagship Atelier",
+          "city": "Ahmedabad",
+          "state": "Gujarat",
+          "zipcode": "380054",
+          "country": "India",
+          "isDefault": true
+        }
+      ],
+      "savedPaymentMethods": [
+        {
+          "_id": "pm_admin_upi",
+          "kind": "upi",
+          "label": "Atelier Director UPI",
+          "upiId": "9825265692@upi",
+          "provider": "Google Pay",
+          "isDefault": true
+        }
+      ]
+    },
+    {
+      "_id": "usr_mxzri5tb_v1dsw0",
+      "name": "Sahil Gondaliya",
+      "email": "sahilgondaliya87@gmail.com",
+      "picture": "https://lh3.googleusercontent.com/a/ACg8ocLThcbfe7RO-sv_8mQUf0L1DaJttoV5z4utgIrbAhIP5umqdQ=s96-c",
+      "role": "subscriber",
+      "tier": "Private Client",
+      "wishlist": [],
+      "address": {
+        "name": "Sahil Gondaliya",
+        "email": "sahilgondaliya87@gmail.com",
+        "number": "11",
+        "address1": "dff",
+        "address2": "11",
+        "city": "11",
+        "state": "11",
+        "zipcode": "11",
+        "country": "United States"
+      },
+      "createdAt": "2026-12-23T06:39:00.335Z",
+      "updatedAt": "2026-12-23T07:02:36.311Z",
+      "savedAddresses": [
+        {
+          "_id": "addr_mxzsnuze_9lef3e",
+          "label": "Primary Address",
+          "name": "Sahil Gondaliya",
+          "email": "sahilgondaliya87@gmail.com",
+          "number": "11",
+          "address1": "dff",
+          "address2": "11",
+          "city": "11",
+          "state": "11",
+          "zipcode": "11",
+          "country": "United States",
+          "isDefault": true
+        }
+      ],
+      "savedPaymentMethods": [
+        {
+          "_id": "pm_mxzsqyqy_92tz3z",
+          "kind": "wallet",
+          "label": "fdd",
+          "upiId": "",
+          "provider": "Google Pay",
+          "walletName": "PhonePe / Paytm Wallet",
+          "handle": "+91 98252 65692",
+          "balanceUsd": 1000,
+          "brand": "Visa Infinite",
+          "last4": "",
+          "expiry": "",
+          "holder": "Sahil Gondaliya",
+          "isDefault": true
+        }
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "_id": "cat_men",
+      "name": "Men",
+      "slug": "men",
+      "description": "Tops, bottoms, outerwear, formalwear, footwear, accessories & Swiss watches.",
+      "images": [
+        {
+          "public_id": "seed_cat_men",
+          "url": "/images/brands/tom-ford-tuxedo.jpg"
+        }
+      ],
+      "createdAt": "2026-10-19T08:35:17.716Z",
+      "updatedAt": "2026-10-19T08:35:17.716Z"
+    },
+    {
+      "_id": "cat_women",
+      "name": "Women",
+      "slug": "women",
+      "description": "Tops, bottoms, evening dresses, outerwear, couture footwear & accessories.",
+      "images": [
+        {
+          "public_id": "seed_cat_women",
+          "url": "/images/brands/valentino-gown.jpg"
+        }
+      ],
+      "createdAt": "2026-10-20T08:35:17.716Z",
+      "updatedAt": "2026-10-20T08:35:17.716Z"
+    },
+    {
+      "_id": "cat_horology",
+      "name": "Watches",
+      "slug": "horology",
+      "description": "Rolex, Patek Philippe, Omega, Cartier & Audemars Piguet timepieces.",
+      "images": [
+        {
+          "public_id": "seed_cat_horology",
+          "url": "/images/brands/rolex-daytona.jpg"
+        }
+      ],
+      "createdAt": "2026-10-24T08:35:17.716Z",
+      "updatedAt": "2026-10-24T08:35:17.716Z"
+    },
+    {
+      "_id": "cat_footwear",
+      "name": "Footwear",
+      "slug": "footwear",
+      "description": "Berluti, Christian Louboutin, Gucci & Jimmy Choo handcrafted shoes.",
+      "images": [
+        {
+          "public_id": "seed_cat_footwear",
+          "url": "/images/brands/louboutin-pumps.jpg"
+        }
+      ],
+      "createdAt": "2026-10-26T08:35:17.716Z",
+      "updatedAt": "2026-10-26T08:35:17.716Z"
+    },
+    {
+      "_id": "cat_leather",
+      "name": "Accessories & Bags",
+      "slug": "fine-leather",
+      "description": "Hermès, Louis Vuitton, Bottega Veneta & Cartier luxury accessories.",
+      "images": [
+        {
+          "public_id": "seed_cat_leather",
+          "url": "/images/brands/hermes-birkin.jpg"
+        }
+      ],
+      "createdAt": "2026-10-28T08:35:17.716Z",
+      "updatedAt": "2026-10-28T08:35:17.716Z"
+    },
+    {
+      "_id": "cat_parfumerie",
+      "name": "Haute Parfumerie",
+      "slug": "haute-parfumerie",
+      "description": "Tom Ford, Dior & Maison Vespera extraits & signature scents.",
+      "images": [
+        {
+          "public_id": "seed_cat_parfumerie",
+          "url": "/images/brands/tom-ford-oud.jpg"
+        }
+      ],
+      "createdAt": "2026-11-01T08:35:17.716Z",
+      "updatedAt": "2026-11-01T08:35:17.716Z"
+    }
+  ],
+  "subs": [
+    {
+      "_id": "sub_men_tops",
+      "name": "Men Tops",
+      "slug": "men-tops",
+      "parent": "cat_men",
+      "section": "Tops",
+      "gender": "Men",
+      "images": [
+        {
+          "url": "/images/brands/ralph-lauren-polo.jpg"
+        }
+      ],
+      "createdAt": "2026-11-03T08:35:17.716Z"
+    },
+    {
+      "_id": "sub_men_bottoms",
+      "name": "Men Bottoms",
+      "slug": "men-bottoms",
+      "parent": "cat_men",
+      "section": "Bottoms",
+      "gender": "Men",
+      "images": [
+        {
+          "url": "/images/brands/zegna-blazer-trousers.jpg"
+        }
+      ],
+      "createdAt": "2026-11-04T08:35:17.716Z"
+    },
+    {
+      "_id": "sub_men_outerwear",
+      "name": "Men Outerwear",
+      "slug": "men-outerwear",
+      "parent": "cat_men",
+      "section": "Outerwear",
+      "gender": "Men",
+      "images": [
+        {
+          "url": "/images/brands/burberry-trench.jpg"
+        }
+      ],
+      "createdAt": "2026-11-05T08:35:17.716Z"
+    },
+    {
+      "_id": "sub_men_formalwear",
+      "name": "Men Formalwear",
+      "slug": "men-formalwear",
+      "parent": "cat_men",
+      "section": "Formalwear",
+      "gender": "Men",
+      "images": [
+        {
+          "url": "/images/brands/tom-ford-tuxedo.jpg"
+        }
+      ],
+      "createdAt": "2026-11-06T08:35:17.716Z"
+    },
+    {
+      "_id": "sub_men_footwear",
+      "name": "Men Footwear",
+      "slug": "men-footwear",
+      "parent": "cat_men",
+      "section": "Footwear",
+      "gender": "Men",
+      "images": [
+        {
+          "url": "/images/brands/berluti-oxford.jpg"
+        }
+      ],
+      "createdAt": "2026-11-07T08:35:17.716Z"
+    },
+    {
+      "_id": "sub_men_accessories",
+      "name": "Men Accessories",
+      "slug": "men-accessories",
+      "parent": "cat_men",
+      "section": "Accessories",
+      "gender": "Men",
+      "images": [
+        {
+          "url": "/images/brands/lv-keepall.jpg"
+        }
+      ],
+      "createdAt": "2026-11-08T08:35:17.716Z"
+    },
+    {
+      "_id": "sub_men_watches",
+      "name": "Men Watches",
+      "slug": "men-watches",
+      "parent": "cat_men",
+      "section": "Watches",
+      "gender": "Men",
+      "images": [
+        {
+          "url": "/images/brands/rolex-daytona.jpg"
+        }
+      ],
+      "createdAt": "2026-11-09T08:35:17.716Z"
+    },
+    {
+      "_id": "sub_women_tops",
+      "name": "Women Tops",
+      "slug": "women-tops",
+      "parent": "cat_women",
+      "section": "Tops",
+      "gender": "Women",
+      "images": [
+        {
+          "url": "/images/brands/chanel-cardigan.jpg"
+        }
+      ],
+      "createdAt": "2026-11-10T08:35:17.716Z"
+    },
+    {
+      "_id": "sub_women_bottoms",
+      "name": "Women Bottoms",
+      "slug": "women-bottoms",
+      "parent": "cat_women",
+      "section": "Bottoms",
+      "gender": "Women",
+      "images": [
+        {
+          "url": "/images/brands/ysl-trousers.jpg"
+        }
+      ],
+      "createdAt": "2026-11-11T08:35:17.716Z"
+    },
+    {
+      "_id": "sub_women_dresses",
+      "name": "Women Dresses",
+      "slug": "women-dresses",
+      "parent": "cat_women",
+      "section": "Dresses",
+      "gender": "Women",
+      "images": [
+        {
+          "url": "/images/brands/valentino-gown.jpg"
+        }
+      ],
+      "createdAt": "2026-11-12T08:35:17.716Z"
+    },
+    {
+      "_id": "sub_women_outerwear",
+      "name": "Women Outerwear",
+      "slug": "women-outerwear",
+      "parent": "cat_women",
+      "section": "Outerwear",
+      "gender": "Women",
+      "images": [
+        {
+          "url": "/images/brands/burberry-waterloo.jpg"
+        }
+      ],
+      "createdAt": "2026-11-13T08:35:17.716Z"
+    },
+    {
+      "_id": "sub_women_footwear",
+      "name": "Women Footwear",
+      "slug": "women-footwear",
+      "parent": "cat_women",
+      "section": "Footwear",
+      "gender": "Women",
+      "images": [
+        {
+          "url": "/images/brands/louboutin-pumps.jpg"
+        }
+      ],
+      "createdAt": "2026-11-14T08:35:17.716Z"
+    },
+    {
+      "_id": "sub_women_accessories",
+      "name": "Women Accessories",
+      "slug": "women-accessories",
+      "parent": "cat_women",
+      "section": "Accessories",
+      "gender": "Women",
+      "images": [
+        {
+          "url": "/images/brands/hermes-birkin.jpg"
+        }
+      ],
+      "createdAt": "2026-11-15T08:35:17.716Z"
+    }
+  ],
+  "products": [
+    {
+      "_id": "prd_men_watch_01",
+      "sku": "RLX-DAY-126505",
+      "title": "Rolex Cosmograph Daytona Everose",
+      "subtitle": "18K Everose Gold · Cerachrom Bezel · 40mm",
+      "slug": "rolex-cosmograph-daytona-everose",
+      "gender": "Men",
+      "section": "Watches",
+      "description": "The legendary Rolex Cosmograph Daytona crafted in 18K Everose gold with black Cerachrom tachymeter bezel, caliber 4131 chronograph movement, and Oysterflex/alligator finish.",
+      "craftsmanship": "Superlative Chronometer (-2/+2 sec/day), 72-hour power reserve, Swiss manufacture.",
+      "price": 38500,
+      "originalPrice": 41200,
+      "badge": "Rolex Flagship",
+      "featured": true,
+      "category": "cat_horology",
+      "subs": [
+        "sub_men_watches"
+      ],
+      "quantity": 3,
+      "sold": 24,
+      "images": [
+        {
+          "public_id": "rlx_day_1",
+          "url": "/images/brands/rolex-daytona.jpg"
+        }
+      ],
+      "shipping": "Yes",
+      "color": "Black",
+      "colors": [
+        "Black",
+        "Brown"
+      ],
+      "sizes": [
+        "40mm"
+      ],
+      "brand": "Rolex",
+      "specs": [
+        {
+          "label": "Brand",
+          "value": "Rolex Geneva"
+        },
+        {
+          "label": "Caliber",
+          "value": "4131 Automatic Chronograph"
+        },
+        {
+          "label": "Case",
+          "value": "40mm 18K Everose Gold"
+        }
+      ],
+      "ratings": [
+        {
+          "star": 5,
+          "title": "Collector Grail",
+          "comment": "Impeccable wrist presence and authentic Rolex box & papers.",
+          "userName": "Arjun S.",
+          "verifiedPurchase": true,
+          "createdAt": "2026-12-19T08:35:17.716Z"
+        }
+      ],
+      "createdAt": "2026-12-22T08:35:17.716Z",
+      "updatedAt": "2026-12-23T09:18:18.697Z"
+    },
+    {
+      "_id": "prd_men_watch_02",
+      "sku": "PPK-NAU-5711R",
+      "title": "Patek Philippe Nautilus Rose Gold",
+      "subtitle": "18K Rose Gold · Embossed Brown Dial · Alligator Strap · 40mm",
+      "slug": "patek-philippe-nautilus-rose-gold",
+      "gender": "Men",
+      "section": "Watches",
+      "description": "An icon of haute horlogerie featuring the rounded octagonal bezel, satin-brushed 18K rose gold architecture on hand-stitched alligator leather, and sapphire exhibition caseback.",
+      "craftsmanship": "Patek Philippe Seal certified, 21K gold central rotor, hand-finished bevels.",
+      "price": 94000,
+      "badge": "Haute Horlogerie",
+      "featured": true,
+      "category": "cat_horology",
+      "subs": [
+        "sub_men_watches"
+      ],
+      "quantity": 2,
+      "sold": 11,
+      "images": [
+        {
+          "public_id": "pp_nau_1",
+          "url": "/images/brands/patek-nautilus.jpg"
+        }
+      ],
+      "shipping": "Yes",
+      "color": "Brown",
+      "colors": [
+        "Brown",
+        "Black"
+      ],
+      "sizes": [
+        "40mm"
+      ],
+      "brand": "Patek Philippe",
+      "specs": [
+        {
+          "label": "Brand",
+          "value": "Patek Philippe"
+        },
+        {
+          "label": "Caliber",
+          "value": "26-330 S C Automatic"
+        },
+        {
+          "label": "Water Resistance",
+          "value": "120m"
+        }
+      ],
+      "ratings": [
+        {
+          "star": 5,
+          "title": "Pinnacle of Swiss Watchmaking",
+          "comment": "Delivered via armored concierge to Ahmedabad.",
+          "userName": "Vikram M.",
+          "verifiedPurchase": true,
+          "createdAt": "2026-12-16T08:35:17.716Z"
+        }
+      ],
+      "createdAt": "2026-12-21T08:35:17.716Z",
+      "updatedAt": "2026-12-23T09:18:18.707Z"
+    },
+    {
+      "_id": "prd_men_watch_03",
+      "sku": "OMG-SPD-310",
+      "title": "Omega Speedmaster Moonwatch Master",
+      "subtitle": "Co-Axial Master Chronometer 3861 · Sapphire Sandwich",
+      "slug": "omega-speedmaster-moonwatch-master",
+      "gender": "Men",
+      "section": "Watches",
+      "description": "Driven by the METAS-certified Co-Axial Master Chronometer Caliber 3861 with step dial, dot over 90 bezel, and brushed asymmetric steel case.",
+      "craftsmanship": "Anti-magnetic to 15,000 gauss, manual-winding chronograph.",
+      "price": 7800,
+      "originalPrice": 8400,
+      "badge": "Iconic Heritage",
+      "featured": false,
+      "category": "cat_horology",
+      "subs": [
+        "sub_men_watches"
+      ],
+      "quantity": 8,
+      "sold": 46,
+      "images": [
+        {
+          "public_id": "omg_spd_1",
+          "url": "/images/brands/omega-speedmaster.jpg"
+        }
+      ],
+      "shipping": "Yes",
+      "color": "Espresso",
+      "colors": [
+        "Espresso",
+        "Black"
+      ],
+      "sizes": [
+        "42mm"
+      ],
+      "brand": "Omega",
+      "specs": [
+        {
+          "label": "Brand",
+          "value": "Omega"
+        },
+        {
+          "label": "Caliber",
+          "value": "3861 METAS Master"
+        }
+      ],
+      "ratings": [
+        {
+          "star": 5,
+          "title": "Timeless chronograph",
+          "comment": "Crisp pusher feel and iconic dial.",
+          "userName": "Rohan K.",
+          "verifiedPurchase": true,
+          "createdAt": "2026-12-14T08:35:17.716Z"
+        }
+      ],
+      "createdAt": "2026-12-20T08:35:17.716Z",
+      "updatedAt": "2026-12-23T09:18:18.714Z"
+    },
+    {
+      "_id": "prd_men_top_01",
+      "sku": "RLP-TOP-101",
+      "title": "Ralph Lauren Purple Label Cashmere Polo",
+      "subtitle": "Italian Mulberry Silk & Cashmere Knit · Mother-of-Pearl Buttons",
+      "slug": "ralph-lauren-purple-label-cashmere-polo",
+      "gender": "Men",
+      "section": "Tops",
+      "description": "Knitted in Italy from fine long-staple cashmere blended with mulberry silk for an effortlessly draped silhouette under tailoring or standalone evening wear.",
+      "craftsmanship": "Hand-linked seams, genuine trocas mother-of-pearl buttons.",
+      "price": 980,
+      "originalPrice": 1150,
+      "badge": "Purple Label",
+      "featured": false,
+      "category": "cat_men",
+      "subs": [
+        "sub_men_tops"
+      ],
+      "quantity": 14,
+      "sold": 52,
+      "images": [
+        {
+          "public_id": "rl_polo_1",
+          "url": "/images/brands/ralph-lauren-polo.jpg"
+        }
+      ],
+      "shipping": "Yes",
+      "color": "Black",
+      "colors": [
+        "Black",
+        "Gray",
+        "Brown"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "brand": "Ralph Lauren",
+      "specs": [
+        {
+          "label": "Brand",
+          "value": "Ralph Lauren Purple Label"
+        },
+        {
+          "label": "Composition",
+          "value": "70% Cashmere, 30% Silk"
+        }
+      ],
+      "ratings": [
+        {
+          "star": 5,
+          "title": "Featherlight luxury",
+          "comment": "Incredible drape and softness.",
+          "userName": "Kabir D.",
+          "verifiedPurchase": true,
+          "createdAt": "2026-12-17T08:35:17.716Z"
+        }
+      ],
+      "createdAt": "2026-12-19T08:35:17.716Z",
+      "updatedAt": "2026-12-23T09:18:18.722Z"
+    },
+    {
+      "_id": "prd_men_top_02",
+      "sku": "PRD-TOP-102",
+      "title": "Prada Re-Nylon & Poplin Luxury Overshirt",
+      "subtitle": "Enameled Triangle Plaque · Crisp Tailored Collar",
+      "slug": "prada-renylon-poplin-overshirt",
+      "gender": "Men",
+      "section": "Tops",
+      "description": "Minimalist Milanese architecture combining crisp stretch cotton poplin with Prada’s signature Re-Nylon chest pocket and enameled metal triangle.",
+      "craftsmanship": "Made in Italy, concealed placket, precision topstitching.",
+      "price": 1350,
+      "badge": "Milan Runway",
+      "featured": false,
+      "category": "cat_men",
+      "subs": [
+        "sub_men_tops"
+      ],
+      "quantity": 9,
+      "sold": 33,
+      "images": [
+        {
+          "public_id": "prd_shirt_1",
+          "url": "/images/brands/prada-overshirt.jpg"
+        }
+      ],
+      "shipping": "Yes",
+      "color": "Black",
+      "colors": [
+        "Black",
+        "White"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "brand": "Prada",
+      "specs": [
+        {
+          "label": "Brand",
+          "value": "Prada"
+        },
+        {
+          "label": "Material",
+          "value": "Poplin & Re-Nylon"
+        }
+      ],
+      "ratings": [],
+      "createdAt": "2026-12-18T08:35:17.716Z",
+      "updatedAt": "2026-12-23T09:18:18.734Z"
+    },
+    {
+      "_id": "prd_men_btm_01",
+      "sku": "ZGN-BTM-201",
+      "title": "Zegna Oasi Cashmere Pleated Trousers",
+      "subtitle": "Double-Pleated High Rise · Horn Adjusters",
+      "slug": "zegna-oasi-cashmere-pleated-trousers",
+      "gender": "Men",
+      "section": "Bottoms",
+      "description": "Cut from traceable Oasi cashmere-wool flannel with sartorial side-tab waist adjusters and crisp double front pleats.",
+      "craftsmanship": "Full knee silk lining, hand-bar-tacked pockets, Made in Italy.",
+      "price": 1290,
+      "badge": "Sartorial",
+      "featured": false,
+      "category": "cat_men",
+      "subs": [
+        "sub_men_bottoms"
+      ],
+      "quantity": 12,
+      "sold": 28,
+      "images": [
+        {
+          "public_id": "zgn_btm_1",
+          "url": "/images/brands/zegna-blazer-trousers.jpg"
+        }
+      ],
+      "shipping": "Yes",
+      "color": "Gray",
+      "colors": [
+        "Gray",
+        "Black"
+      ],
+      "sizes": [
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "brand": "Zegna",
+      "specs": [
+        {
+          "label": "Brand",
+          "value": "Ermenegildo Zegna"
+        },
+        {
+          "label": "Fit",
+          "value": "Tailored Pleated"
+        }
+      ],
+      "ratings": [],
+      "createdAt": "2026-12-17T08:35:17.716Z",
+      "updatedAt": "2026-12-23T09:18:18.743Z"
+    },
+    {
+      "_id": "prd_men_btm_02",
+      "sku": "TFD-BTM-202",
+      "title": "Tom Ford Shelton Slim Wool Trousers",
+      "subtitle": "Super 150s Barathea Wool · Signature Buckle Tabs",
+      "slug": "tom-ford-shelton-slim-wool-trousers",
+      "gender": "Men",
+      "section": "Bottoms",
+      "description": "Precision-cut evening trousers featuring Tom Ford’s signature golden side-buckle adjusters and razor-sharp leg crease.",
+      "craftsmanship": "Made in Switzerland, horn buttons, cupro lining.",
+      "price": 1450,
+      "badge": "Bestseller",
+      "featured": false,
+      "category": "cat_men",
+      "subs": [
+        "sub_men_bottoms"
+      ],
+      "quantity": 10,
+      "sold": 39,
+      "images": [
+        {
+          "public_id": "tfd_btm_1",
+          "url": "/images/brands/tom-ford-trousers.jpg"
+        }
+      ],
+      "shipping": "Yes",
+      "color": "Black",
+      "colors": [
+        "Black",
+        "Blue"
+      ],
+      "sizes": [
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "brand": "Tom Ford",
+      "specs": [
+        {
+          "label": "Brand",
+          "value": "Tom Ford"
+        },
+        {
+          "label": "Fabric",
+          "value": "Super 150s Wool"
+        }
+      ],
+      "ratings": [],
+      "createdAt": "2026-12-16T08:35:17.716Z",
+      "updatedAt": "2026-12-23T09:18:18.752Z"
+    },
+    {
+      "_id": "prd_men_out_01",
+      "sku": "BRB-OUT-301",
+      "title": "Burberry Kensington Cashmere Trench Coat",
+      "subtitle": "Double-Breasted Italian Cashmere · Vintage Check Lining",
+      "slug": "burberry-kensington-cashmere-trench",
+      "gender": "Men",
+      "section": "Outerwear",
+      "description": "Woven in Italy from brushed pure cashmere, reimagining Burberry’s iconic Kensington silhouette with storm flaps and buffalo horn buttons.",
+      "craftsmanship": "Hand-finished collar, signature D-ring belt.",
+      "price": 3450,
+      "originalPrice": 3800,
+      "badge": "Heritage Icon",
+      "featured": true,
+      "category": "cat_men",
+      "subs": [
+        "sub_men_outerwear"
+      ],
+      "quantity": 6,
+      "sold": 41,
+      "images": [
+        {
+          "public_id": "brb_tr_1",
+          "url": "/images/brands/burberry-trench.jpg"
+        }
+      ],
+      "shipping": "Yes",
+      "color": "Black",
+      "colors": [
+        "Black",
+        "Brown"
+      ],
+      "sizes": [
+        "46",
+        "48",
+        "50",
+        "52"
+      ],
+      "brand": "Burberry",
+      "specs": [
+        {
+          "label": "Brand",
+          "value": "Burberry London"
+        },
+        {
+          "label": "Material",
+          "value": "100% Brushed Cashmere"
+        }
+      ],
+      "ratings": [
+        {
+          "star": 5,
+          "title": "Timeless British-Italian craftsmanship",
+          "comment": "Warm and razor sharp.",
+          "userName": "Siddharth R.",
+          "verifiedPurchase": true,
+          "createdAt": "2026-12-18T08:35:17.716Z"
+        }
+      ],
+      "createdAt": "2026-12-20T08:35:17.716Z",
+      "updatedAt": "2026-12-23T09:18:18.716Z"
+    },
+    {
+      "_id": "prd_men_out_02",
+      "sku": "TFD-OUT-302",
+      "title": "Tom Ford Atticus Double-Faced Cashmere Overcoat",
+      "subtitle": "Peaked Velvet-Trim Lapel · 620gsm Cashmere",
+      "slug": "tom-ford-atticus-cashmere-overcoat",
+      "gender": "Men",
+      "section": "Outerwear",
+      "description": "Architectural broad-shouldered overcoat tailored in Biella with zero heavy padding for fluid evening drape.",
+      "craftsmanship": "18+ hours of hand-felled seams, natural horn buttons.",
+      "price": 4950,
+      "badge": "Atelier Exclusive",
+      "featured": false,
+      "category": "cat_men",
+      "subs": [
+        "sub_men_outerwear"
+      ],
+      "quantity": 4,
+      "sold": 22,
+      "images": [
+        {
+          "public_id": "tfd_coat_1",
+          "url": "/images/brands/tom-ford-overcoat.jpg"
+        }
+      ],
+      "shipping": "Yes",
+      "color": "Espresso",
+      "colors": [
+        "Espresso",
+        "Black"
+      ],
+      "sizes": [
+        "48",
+        "50",
+        "52"
+      ],
+      "brand": "Tom Ford",
+      "specs": [
+        {
+          "label": "Brand",
+          "value": "Tom Ford"
+        },
+        {
+          "label": "Weight",
+          "value": "620gsm Double-Faced Cashmere"
+        }
+      ],
+      "ratings": [],
+      "createdAt": "2026-12-15T08:35:17.716Z",
+      "updatedAt": "2026-12-23T09:18:18.758Z"
+    },
+    {
+      "_id": "prd_men_frm_01",
+      "sku": "TFD-FRM-401",
+      "title": "Tom Ford O’Connor Silk-Lapel Tuxedo",
+      "subtitle": "Mulberry Silk Grosgrain Peak Lapels · Full Canvas",
+      "slug": "tom-ford-oconnor-silk-lapel-tuxedo",
+      "gender": "Men",
+      "section": "Formalwear",
+      "description": "The benchmark of modern black-tie tailoring: sharp roped shoulders, sculpted waist suppression, and luminous mulberry silk grosgrain lapels.",
+      "craftsmanship": "Full floating horsehair canvas, functional surgeon cuffs.",
+      "price": 5800,
+      "originalPrice": 6300,
+      "badge": "Black-Tie Icon",
+      "featured": true,
+      "category": "cat_men",
+      "subs": [
+        "sub_men_formalwear"
+      ],
+      "quantity": 5,
+      "sold": 34,
+      "images": [
+        {
+          "public_id": "tfd_tux_1",
+          "url": "/images/brands/tom-ford-tuxedo.jpg"
+        }
+      ],
+      "shipping": "Yes",
+      "color": "Black",
+      "colors": [
+        "Black"
+      ],
+      "sizes": [
+        "46",
+        "48",
+        "50",
+        "52"
+      ],
+      "brand": "Tom Ford",
+      "specs": [
+        {
+          "label": "Brand",
+          "value": "Tom Ford"
+        },
+        {
+          "label": "Fabric",
+          "value": "Barathea Wool & Mulberry Silk"
+        }
+      ],
+      "ratings": [
+        {
+          "star": 5,
+          "title": "Unmatched red-carpet silhouette",
+          "comment": "Tailoring perfection straight out of the garment trunk.",
+          "userName": "Aarav V.",
+          "verifiedPurchase": true,
+          "createdAt": "2026-12-20T08:35:17.716Z"
+        }
+      ],
+      "createdAt": "2026-12-21T08:35:17.716Z",
+      "updatedAt": "2026-12-23T09:18:18.710Z"
+    },
+    {
+      "_id": "prd_men_frm_02",
+      "sku": "ZGN-FRM-402",
+      "title": "Zegna Torino Silk-Wool Evening Suit",
+      "subtitle": "Midnight Obsidian Twill · Satin Shawl Collar",
+      "slug": "zegna-torino-silk-wool-evening-suit",
+      "gender": "Men",
+      "section": "Formalwear",
+      "description": "Woven in Trivero from Super 170s wool and natural silk for a subtle midnight sheen engineered for formal galas.",
+      "craftsmanship": "Hand-picked Milanese lapel stitching, Bemberg silk lining.",
+      "price": 4100,
+      "badge": "Milan Tailoring",
+      "featured": false,
+      "category": "cat_men",
+      "subs": [
+        "sub_men_formalwear"
+      ],
+      "quantity": 7,
+      "sold": 19,
+      "images": [
+        {
+          "public_id": "zgn_suit_1",
+          "url": "/images/brands/zegna-suit.jpg"
+        }
+      ],
+      "shipping": "Yes",
+      "color": "Black",
+      "colors": [
+        "Black",
+        "Blue"
+      ],
+      "sizes": [
+        "46",
+        "48",
+        "50",
+        "52"
+      ],
+      "brand": "Zegna",
+      "specs": [
+        {
+          "label": "Brand",
+          "value": "Zegna"
+        },
+        {
+          "label": "Origin",
+          "value": "Milan, Italy"
+        }
+      ],
+      "ratings": [],
+      "createdAt": "2026-12-14T08:35:17.716Z",
+      "updatedAt": "2026-12-23T09:18:18.763Z"
+    },
+    {
+      "_id": "prd_men_shs_01",
+      "sku": "BRL-SHS-501",
+      "title": "Berluti Alessandro Wholecut Venezia Oxfords",
+      "subtitle": "Single-Piece Patinated Calfskin · Blake Construction",
+      "slug": "berluti-alessandro-wholecut-oxfords",
+      "gender": "Men",
+      "section": "Footwear",
+      "description": "Crafted from a single seamless cut of Berluti’s legendary Venezia leather with hand-applied Nero Grigio patina and sculpted beveled waist.",
+      "craftsmanship": "Hand-patinated in Paris, cedar shoe trees included.",
+      "price": 2350,
+      "originalPrice": 2600,
+      "badge": "Paris Bespoke",
+      "featured": true,
+      "category": "cat_footwear",
+      "subs": [
+        "sub_men_footwear"
+      ],
+      "quantity": 7,
+      "sold": 37,
+      "images": [
+        {
+          "public_id": "brl_ox_1",
+          "url": "/images/brands/berluti-oxford.jpg"
+        }
+      ],
+      "shipping": "Yes",
+      "color": "Black",
+      "colors": [
+        "Black",
+        "Brown"
+      ],
+      "sizes": [
+        "UK 7",
+        "UK 8",
+        "UK 9",
+        "UK 10",
+        "UK 11"
+      ],
+      "brand": "Berluti",
+      "specs": [
+        {
+          "label": "Brand",
+          "value": "Berluti Paris"
+        },
+        {
+          "label": "Leather",
+          "value": "Wholecut Venezia Calf"
+        }
+      ],
+      "ratings": [
+        {
+          "star": 5,
+          "title": "Art on leather",
+          "comment": "Zero seams and extraordinary mirror shine.",
+          "userName": "Neel S.",
+          "verifiedPurchase": true,
+          "createdAt": "2026-12-18T08:35:17.716Z"
+        }
+      ],
+      "createdAt": "2026-12-21T08:35:17.716Z",
+      "updatedAt": "2026-12-23T09:18:18.712Z"
+    },
+    {
+      "_id": "prd_men_shs_02",
+      "sku": "GCC-SHS-502",
+      "title": "Gucci Horsebit 1953 Italian Loafers",
+      "subtitle": "Supple Box Calfskin · Brushed Gold Horsebit Hardware",
+      "slug": "gucci-horsebit-1953-loafers",
+      "gender": "Men",
+      "section": "Footwear",
+      "description": "The archival 1953 Florence loafer featuring Blake-stitched leather soles and Gucci’s signature light-gold equestrian horsebit.",
+      "craftsmanship": "Made in Florence, unlined supple vamp for immediate comfort.",
+      "price": 1050,
+      "badge": "Bestseller",
+      "featured": false,
+      "category": "cat_footwear",
+      "subs": [
+        "sub_men_footwear"
+      ],
+      "quantity": 13,
+      "sold": 61,
+      "images": [
+        {
+          "public_id": "gcc_lfr_1",
+          "url": "/images/brands/gucci-loafer.jpg"
+        }
+      ],
+      "shipping": "Yes",
+      "color": "Black",
+      "colors": [
+        "Black",
+        "Brown"
+      ],
+      "sizes": [
+        "UK 7",
+        "UK 8",
+        "UK 9",
+        "UK 10"
+      ],
+      "brand": "Gucci",
+      "specs": [
+        {
+          "label": "Brand",
+          "value": "Gucci"
+        },
+        {
+          "label": "Origin",
+          "value": "Florence, Italy"
+        }
+      ],
+      "ratings": [],
+      "createdAt": "2026-12-17T08:35:17.716Z",
+      "updatedAt": "2026-12-23T09:18:18.745Z"
+    },
+    {
+      "_id": "prd_men_acc_01",
+      "sku": "LVM-ACC-601",
+      "title": "Louis Vuitton Keepall 50 Monogram Eclipse",
+      "subtitle": "Coated Canvas & Cowhide Trim · Cabin Weekender",
+      "slug": "louis-vuitton-keepall-50-eclipse",
+      "gender": "Men",
+      "section": "Accessories",
+      "description": "The quintessential Louis Vuitton travel companion rendered in nocturnal Monogram Eclipse canvas with matte ruthenium hardware and leather strap.",
+      "craftsmanship": "Handcrafted in France, cotton textile lining, engraved padlock.",
+      "price": 2790,
+      "badge": "Travel Icon",
+      "featured": false,
+      "category": "cat_leather",
+      "subs": [
+        "sub_men_accessories"
+      ],
+      "quantity": 8,
+      "sold": 49,
+      "images": [
+        {
+          "public_id": "lv_kp_1",
+          "url": "/images/brands/lv-keepall.jpg"
+        }
+      ],
+      "shipping": "Yes",
+      "color": "Espresso",
+      "colors": [
+        "Espresso",
+        "Black"
+      ],
+      "sizes": [
+        "50cm Cabin"
+      ],
+      "brand": "Louis Vuitton",
+      "specs": [
+        {
+          "label": "Brand",
+          "value": "Louis Vuitton"
+        },
+        {
+          "label": "Origin",
+          "value": "Paris, France"
+        }
+      ],
+      "ratings": [],
+      "createdAt": "2026-12-19T08:35:17.716Z",
+      "updatedAt": "2026-12-23T09:18:18.724Z"
+    },
+    {
+      "_id": "prd_men_acc_02",
+      "sku": "CRT-ACC-602",
+      "title": "Cartier Santos Titanium & Gold Sunglasses",
+      "subtitle": "Brushed Titanium Frame · Signature Screws & Polarized Optics",
+      "slug": "cartier-santos-titanium-sunglasses",
+      "gender": "Men",
+      "section": "Accessories",
+      "description": "Inspired by the Santos wristwatch bezel, crafted from featherweight brushed titanium with champagne gold screw rivets.",
+      "craftsmanship": "Made in France, 100% UVA/UVB anti-reflective polarized lenses.",
+      "price": 1180,
+      "badge": "Cartier Eyewear",
+      "featured": false,
+      "category": "cat_leather",
+      "subs": [
+        "sub_men_accessories"
+      ],
+      "quantity": 11,
+      "sold": 42,
+      "images": [
+        {
+          "public_id": "crt_sun_1",
+          "url": "/images/brands/cartier-sunglasses.jpg"
+        }
+      ],
+      "shipping": "Yes",
+      "color": "Black",
+      "colors": [
+        "Black",
+        "Yellow"
+      ],
+      "sizes": [
+        "58-16-140mm"
+      ],
+      "brand": "Cartier",
+      "specs": [
+        {
+          "label": "Brand",
+          "value": "Cartier Paris"
+        },
+        {
+          "label": "Material",
+          "value": "Titanium & Champagne Gold"
+        }
+      ],
+      "ratings": [],
+      "createdAt": "2026-12-18T08:35:17.716Z",
+      "updatedAt": "2026-12-23T09:18:18.736Z"
+    },
+    {
+      "_id": "prd_women_dress_01",
+      "sku": "VLT-DRS-701",
+      "title": "Valentino V-Logo Crepe Couture Dress",
+      "subtitle": "Virgin Wool-Silk Crepe · Signature Gold Emblem",
+      "slug": "valentino-sculpted-silk-cady-evening-gown",
+      "gender": "Women",
+      "section": "Dresses",
+      "description": "Tailored at Maison Valentino’s Rome atelier in structured black wool-silk crepe couture with belting detail, front flap pockets, and signature V-Gold plaque.",
+      "craftsmanship": "Virgin wool-silk crepe couture, pure silk habotai lining.",
+      "price": 4650,
+      "originalPrice": 5100,
+      "badge": "Haute Couture Edit",
+      "featured": true,
+      "category": "cat_women",
+      "subs": [
+        "sub_women_dresses"
+      ],
+      "quantity": 4,
+      "sold": 27,
+      "images": [
+        {
+          "public_id": "vlt_drs_1",
+          "url": "/images/brands/valentino-gown.jpg"
+        }
+      ],
+      "shipping": "Yes",
+      "color": "Black",
+      "colors": [
+        "Black",
+        "Purple"
+      ],
+      "sizes": [
+        "IT 38",
+        "IT 40",
+        "IT 42",
+        "IT 44"
+      ],
+      "brand": "Valentino",
+      "specs": [
+        {
+          "label": "Brand",
+          "value": "Valentino Garavani"
+        },
+        {
+          "label": "Fabric",
+          "value": "100% Silk Cady"
+        }
+      ],
+      "ratings": [
+        {
+          "star": 5,
+          "title": "Breathtaking drape",
+          "comment": "Wore this to a gala in Mumbai—effortless elegance.",
+          "userName": "Ananya K.",
+          "verifiedPurchase": true,
+          "createdAt": "2026-12-20T08:35:17.716Z"
+        }
+      ],
+      "createdAt": "2026-12-22T08:35:17.716Z",
+      "updatedAt": "2026-12-23T09:18:18.699Z"
+    },
+    {
+      "_id": "prd_women_dress_02",
+      "sku": "DOR-DRS-702",
+      "title": "Dior Bar Silhouette Pleated Silk Midi Dress",
+      "subtitle": "New Look Nipped Waist · Virgin Wool & Silk",
+      "slug": "dior-bar-pleated-silk-midi-dress",
+      "gender": "Women",
+      "section": "Dresses",
+      "description": "An homage to Christian Dior’s iconic 1947 Bar silhouette, sculpted from virgin wool and silk with knife-pleated skirt movement.",
+      "craftsmanship": "Crafted in Paris, tonal silk lining.",
+      "price": 4200,
+      "badge": "Paris Runway",
+      "featured": false,
+      "category": "cat_women",
+      "subs": [
+        "sub_women_dresses"
+      ],
+      "quantity": 5,
+      "sold": 31,
+      "images": [
+        {
+          "public_id": "dor_drs_1",
+          "url": "/images/brands/dior-dress.jpg"
+        }
+      ],
+      "shipping": "Yes",
+      "color": "Black",
+      "colors": [
+        "Black"
+      ],
+      "sizes": [
+        "FR 34",
+        "FR 36",
+        "FR 38",
+        "FR 40"
+      ],
+      "brand": "Dior",
+      "specs": [
+        {
+          "label": "Brand",
+          "value": "Christian Dior"
+        },
+        {
+          "label": "Origin",
+          "value": "Paris, France"
+        }
+      ],
+      "ratings": [],
+      "createdAt": "2026-12-19T08:35:17.716Z",
+      "updatedAt": "2026-12-23T09:18:18.727Z"
+    },
+    {
+      "_id": "prd_women_top_01",
+      "sku": "CHN-TOP-801",
+      "title": "Chanel Cashmere & Pearl-Button Cardigan",
+      "subtitle": "Scottish Cashmere Knit · Gripoix Jewel Buttons",
+      "slug": "chanel-cashmere-pearl-button-cardigan",
+      "gender": "Women",
+      "section": "Tops",
+      "description": "Woven in fine Scottish cashmere with subtle ribbed cuffs and signature Chanel jewel-tone pearl buttons.",
+      "craftsmanship": "Hand-finished plackets, pure cashmere.",
+      "price": 3490,
+      "badge": "Rue Cambon",
+      "featured": false,
+      "category": "cat_women",
+      "subs": [
+        "sub_women_tops"
+      ],
+      "quantity": 6,
+      "sold": 29,
+      "images": [
+        {
+          "public_id": "chn_top_1",
+          "url": "/images/brands/chanel-cardigan.jpg"
+        }
+      ],
+      "shipping": "Yes",
+      "color": "Black",
+      "colors": [
+        "Black",
+        "White"
+      ],
+      "sizes": [
+        "FR 34",
+        "FR 36",
+        "FR 38",
+        "FR 40"
+      ],
+      "brand": "Chanel",
+      "specs": [
+        {
+          "label": "Brand",
+          "value": "Chanel"
+        },
+        {
+          "label": "Material",
+          "value": "100% Scottish Cashmere"
+        }
+      ],
+      "ratings": [],
+      "createdAt": "2026-12-18T08:35:17.716Z",
+      "updatedAt": "2026-12-23T09:18:18.738Z"
+    },
+    {
+      "_id": "prd_women_top_02",
+      "sku": "DOR-TOP-802",
+      "title": "Dior Silk Crêpe de Chine Atelier Blouse",
+      "subtitle": "Draped Neckline · Covered Silk Buttons",
+      "slug": "dior-silk-crepe-atelier-blouse",
+      "gender": "Women",
+      "section": "Tops",
+      "description": "Fluid ivory-and-noir mulberry silk crêpe blouse tailored with billowing cuffs and covered micro-buttons.",
+      "craftsmanship": "Made in Italy, French seams throughout.",
+      "price": 1750,
+      "badge": "New Arrival",
+      "featured": false,
+      "category": "cat_women",
+      "subs": [
+        "sub_women_tops"
+      ],
+      "quantity": 9,
+      "sold": 25,
+      "images": [
+        {
+          "public_id": "dor_top_1",
+          "url": "/images/brands/dior-blouse.jpg"
+        }
+      ],
+      "shipping": "Yes",
+      "color": "White",
+      "colors": [
+        "White",
+        "Black"
+      ],
+      "sizes": [
+        "FR 34",
+        "FR 36",
+        "FR 38",
+        "FR 40"
+      ],
+      "brand": "Dior",
+      "specs": [
+        {
+          "label": "Brand",
+          "value": "Dior"
+        },
+        {
+          "label": "Material",
+          "value": "100% Mulberry Silk"
+        }
+      ],
+      "ratings": [],
+      "createdAt": "2026-12-16T08:35:17.716Z",
+      "updatedAt": "2026-12-23T09:18:18.756Z"
+    },
+    {
+      "_id": "prd_women_btm_01",
+      "sku": "YSL-BTM-901",
+      "title": "Saint Laurent Grain de Poudre Tailored Trousers",
+      "subtitle": "High-Waisted Wide Leg · Paris Smoking Silhouette",
+      "slug": "saint-laurent-grain-de-poudre-trousers",
+      "gender": "Women",
+      "section": "Bottoms",
+      "description": "Iconic Le Smoking wide-leg trousers cut in crisp virgin wool grain de poudre with elongated pressed creases.",
+      "craftsmanship": "Made in Italy, silk-lined waistband.",
+      "price": 1490,
+      "badge": "Le Smoking",
+      "featured": false,
+      "category": "cat_women",
+      "subs": [
+        "sub_women_bottoms"
+      ],
+      "quantity": 10,
+      "sold": 38,
+      "images": [
+        {
+          "public_id": "ysl_btm_1",
+          "url": "/images/brands/ysl-trousers.jpg"
+        }
+      ],
+      "shipping": "Yes",
+      "color": "Black",
+      "colors": [
+        "Black"
+      ],
+      "sizes": [
+        "FR 34",
+        "FR 36",
+        "FR 38",
+        "FR 40"
+      ],
+      "brand": "Saint Laurent",
+      "specs": [
+        {
+          "label": "Brand",
+          "value": "Saint Laurent"
+        },
+        {
+          "label": "Fabric",
+          "value": "100% Virgin Wool"
+        }
+      ],
+      "ratings": [],
+      "createdAt": "2026-12-17T08:35:17.716Z",
+      "updatedAt": "2026-12-23T09:18:18.748Z"
+    },
+    {
+      "_id": "prd_women_btm_02",
+      "sku": "GCC-BTM-902",
+      "title": "Gucci GG Jacquard Silk Palazzo Pants",
+      "subtitle": "Flowing Wide Silhouette · Elasticated Velvet Trim",
+      "slug": "gucci-gg-jacquard-silk-palazzo-pants",
+      "gender": "Women",
+      "section": "Bottoms",
+      "description": "Fluid twilight-tone silk twill palazzo trousers woven with tonal GG jacquard for effortless resort and evening elegance.",
+      "craftsmanship": "Made in Italy, 100% silk twill.",
+      "price": 1620,
+      "badge": "Resort Edit",
+      "featured": false,
+      "category": "cat_women",
+      "subs": [
+        "sub_women_bottoms"
+      ],
+      "quantity": 8,
+      "sold": 21,
+      "images": [
+        {
+          "public_id": "gcc_btm_1",
+          "url": "/images/brands/gucci-palazzo.jpg"
+        }
+      ],
+      "shipping": "Yes",
+      "color": "Purple",
+      "colors": [
+        "Purple",
+        "Black"
+      ],
+      "sizes": [
+        "IT 38",
+        "IT 40",
+        "IT 42"
+      ],
+      "brand": "Gucci",
+      "specs": [
+        {
+          "label": "Brand",
+          "value": "Gucci"
+        },
+        {
+          "label": "Material",
+          "value": "100% Silk Jacquard"
+        }
+      ],
+      "ratings": [],
+      "createdAt": "2026-12-15T08:35:17.716Z",
+      "updatedAt": "2026-12-23T09:18:18.760Z"
+    },
+    {
+      "_id": "prd_women_out_01",
+      "sku": "BRB-WOT-1001",
+      "title": "Burberry Waterloo Long Cashmere Coat",
+      "subtitle": "Belted Raglan Sleeve · Pure Scottish Cashmere",
+      "slug": "burberry-waterloo-long-cashmere-coat",
+      "gender": "Women",
+      "section": "Outerwear",
+      "description": "Cut to a sweeping maxi length in sumptuous double-faced cashmere with horn buttons and relaxed belted waist.",
+      "craftsmanship": "Woven in Scotland, finished in Italy.",
+      "price": 3650,
+      "badge": "Winter Signature",
+      "featured": false,
+      "category": "cat_women",
+      "subs": [
+        "sub_women_outerwear"
+      ],
+      "quantity": 5,
+      "sold": 26,
+      "images": [
+        {
+          "public_id": "brb_wcoat_1",
+          "url": "/images/brands/burberry-waterloo.jpg"
+        }
+      ],
+      "shipping": "Yes",
+      "color": "Black",
+      "colors": [
+        "Black",
+        "Brown"
+      ],
+      "sizes": [
+        "UK 6",
+        "UK 8",
+        "UK 10",
+        "UK 12"
+      ],
+      "brand": "Burberry",
+      "specs": [
+        {
+          "label": "Brand",
+          "value": "Burberry"
+        },
+        {
+          "label": "Material",
+          "value": "100% Cashmere"
+        }
+      ],
+      "ratings": [],
+      "createdAt": "2026-12-18T08:35:17.716Z",
+      "updatedAt": "2026-12-23T09:18:18.741Z"
+    },
+    {
+      "_id": "prd_women_out_02",
+      "sku": "PRD-WOT-1002",
+      "title": "Prada Double-Breasted Virgin Wool Atelier Coat",
+      "subtitle": "Architectural Lapel · Silk Satin Lining",
+      "slug": "prada-double-breasted-wool-atelier-coat",
+      "gender": "Women",
+      "section": "Outerwear",
+      "description": "Structured Milanese overcoat featuring sharp tailored shoulders, tonal horn buttons, and Prada’s enamel emblem at the nape.",
+      "craftsmanship": "Made in Italy, heavyweight virgin wool.",
+      "price": 3900,
+      "badge": "Milan Runway",
+      "featured": false,
+      "category": "cat_women",
+      "subs": [
+        "sub_women_outerwear"
+      ],
+      "quantity": 6,
+      "sold": 18,
+      "images": [
+        {
+          "public_id": "prd_wcoat_1",
+          "url": "/images/brands/prada-coat.jpg"
+        }
+      ],
+      "shipping": "Yes",
+      "color": "Gray",
+      "colors": [
+        "Gray",
+        "Black"
+      ],
+      "sizes": [
+        "IT 38",
+        "IT 40",
+        "IT 42"
+      ],
+      "brand": "Prada",
+      "specs": [
+        {
+          "label": "Brand",
+          "value": "Prada"
+        },
+        {
+          "label": "Material",
+          "value": "Virgin Wool & Silk"
+        }
+      ],
+      "ratings": [],
+      "createdAt": "2026-12-14T08:35:17.716Z",
+      "updatedAt": "2026-12-23T09:18:18.765Z"
+    },
+    {
+      "_id": "prd_women_shs_01",
+      "sku": "CLB-SHS-1101",
+      "title": "Christian Louboutin So Kate 100 Pumps",
+      "subtitle": "Gloss Patent Calfskin · Iconic Red Lacquer Sole",
+      "slug": "christian-louboutin-so-kate-100-pumps",
+      "gender": "Women",
+      "section": "Footwear",
+      "description": "Christian Louboutin’s signature pointed-toe stiletto crafted in mirror-gloss black patent leather atop a sleek 100mm heel and iconic red sole.",
+      "craftsmanship": "Made in Italy, hand-lasted arched silhouette.",
+      "price": 895,
+      "originalPrice": 960,
+      "badge": "Iconic Red Sole",
+      "featured": true,
+      "category": "cat_footwear",
+      "subs": [
+        "sub_women_footwear"
+      ],
+      "quantity": 10,
+      "sold": 84,
+      "images": [
+        {
+          "public_id": "clb_sk_1",
+          "url": "/images/brands/louboutin-pumps.jpg"
+        }
+      ],
+      "shipping": "Yes",
+      "color": "Black",
+      "colors": [
+        "Black",
+        "Red"
+      ],
+      "sizes": [
+        "EU 36",
+        "EU 37",
+        "EU 38",
+        "EU 39",
+        "EU 40"
+      ],
+      "brand": "Christian Louboutin",
+      "specs": [
+        {
+          "label": "Brand",
+          "value": "Christian Louboutin"
+        },
+        {
+          "label": "Heel Height",
+          "value": "100mm"
+        }
+      ],
+      "ratings": [
+        {
+          "star": 5,
+          "title": "Pure sculpted elegance",
+          "comment": "Arrived with dust bags and spare heel tips.",
+          "userName": "Rhea M.",
+          "verifiedPurchase": true,
+          "createdAt": "2026-12-21T08:35:17.716Z"
+        }
+      ],
+      "createdAt": "2026-12-22T08:35:17.716Z",
+      "updatedAt": "2026-12-23T09:18:18.702Z"
+    },
+    {
+      "_id": "prd_women_shs_02",
+      "sku": "JMC-SHS-1102",
+      "title": "Jimmy Choo Saeda Crystal-Ankle Satin Heels",
+      "subtitle": "Italian Silk Satin · Hand-Set Crystal Anklet",
+      "slug": "jimmy-choo-saeda-crystal-ankle-heels",
+      "gender": "Women",
+      "section": "Footwear",
+      "description": "Delicate nocturnal silk-satin evening pumps crowned with a hand-linked crystal ankle chain that drapes like fine jewelry.",
+      "craftsmanship": "Hand-crafted in Italy, leather footbed.",
+      "price": 1095,
+      "badge": "Bridal & Gala",
+      "featured": false,
+      "category": "cat_footwear",
+      "subs": [
+        "sub_women_footwear"
+      ],
+      "quantity": 8,
+      "sold": 43,
+      "images": [
+        {
+          "public_id": "jmc_sd_1",
+          "url": "/images/brands/jimmy-choo-saeda.jpg"
+        }
+      ],
+      "shipping": "Yes",
+      "color": "Black",
+      "colors": [
+        "Black",
+        "Yellow"
+      ],
+      "sizes": [
+        "EU 36",
+        "EU 37",
+        "EU 38",
+        "EU 39"
+      ],
+      "brand": "Jimmy Choo",
+      "specs": [
+        {
+          "label": "Brand",
+          "value": "Jimmy Choo"
+        },
+        {
+          "label": "Material",
+          "value": "Silk Satin & Crystals"
+        }
+      ],
+      "ratings": [],
+      "createdAt": "2026-12-19T08:35:17.716Z",
+      "updatedAt": "2026-12-23T09:18:18.729Z"
+    },
+    {
+      "_id": "prd_women_acc_01",
+      "sku": "HRM-ACC-1201",
+      "title": "Hermès Birkin 30 Togo Leather Noir",
+      "subtitle": "Togo Calfskin · Brushed Palladium Hardware",
+      "slug": "hermes-birkin-30-togo-noir",
+      "gender": "Women",
+      "section": "Accessories",
+      "description": "The world’s most coveted leather icon, hand-saddle-stitched by a single Hermès artisan in supple Noir Togo calfskin with palladium lock and clochette.",
+      "craftsmanship": "Hand-stitched waxed linen thread, stamped year mark, full box & receipt.",
+      "price": 24500,
+      "badge": "Collector Vault",
+      "featured": true,
+      "category": "cat_leather",
+      "subs": [
+        "sub_women_accessories"
+      ],
+      "quantity": 2,
+      "sold": 14,
+      "images": [
+        {
+          "public_id": "hrm_brk_1",
+          "url": "/images/brands/hermes-birkin.jpg"
+        }
+      ],
+      "shipping": "Yes",
+      "color": "Black",
+      "colors": [
+        "Black",
+        "Brown"
+      ],
+      "sizes": [
+        "30cm"
+      ],
+      "brand": "Hermès",
+      "specs": [
+        {
+          "label": "Brand",
+          "value": "Hermès Paris"
+        },
+        {
+          "label": "Leather",
+          "value": "Togo Calfskin"
+        }
+      ],
+      "ratings": [
+        {
+          "star": 5,
+          "title": "Authentic & pristine",
+          "comment": "Arrived sealed with white-glove courier.",
+          "userName": "Kavya N.",
+          "verifiedPurchase": true,
+          "createdAt": "2026-12-18T08:35:17.716Z"
+        }
+      ],
+      "createdAt": "2026-12-22T08:35:17.716Z",
+      "updatedAt": "2026-12-23T09:18:18.705Z"
+    },
+    {
+      "_id": "prd_women_acc_02",
+      "sku": "CRT-ACC-1202",
+      "title": "Cartier Panthère 18K Yellow Gold Watch",
+      "subtitle": "Small Model · Blued-Steel Hands & Sapphire Crown",
+      "slug": "cartier-panthere-18k-gold-watch",
+      "gender": "Women",
+      "section": "Accessories",
+      "description": "Both fine jewelry bracelet and Swiss dress watch—featuring Cartier’s ultra-supple 18K gold link bracelet and Roman numeral dial.",
+      "craftsmanship": "Made in Switzerland, blue synthetic spinel crown.",
+      "price": 26800,
+      "badge": "Jewelry Watch",
+      "featured": false,
+      "category": "cat_horology",
+      "subs": [
+        "sub_women_accessories"
+      ],
+      "quantity": 4,
+      "sold": 19,
+      "images": [
+        {
+          "public_id": "crt_pnt_1",
+          "url": "/images/brands/cartier-panthere.jpg"
+        }
+      ],
+      "shipping": "Yes",
+      "color": "Yellow",
+      "colors": [
+        "Yellow"
+      ],
+      "sizes": [
+        "22mm × 30mm"
+      ],
+      "brand": "Cartier",
+      "specs": [
+        {
+          "label": "Brand",
+          "value": "Cartier"
+        },
+        {
+          "label": "Material",
+          "value": "18K Yellow Gold"
+        }
+      ],
+      "ratings": [],
+      "createdAt": "2026-12-20T08:35:17.716Z",
+      "updatedAt": "2026-12-23T09:18:18.719Z"
+    },
+    {
+      "_id": "prd_women_acc_03",
+      "sku": "BVN-ACC-1203",
+      "title": "Bottega Veneta Jodie Intrecciato Clutch",
+      "subtitle": "Hand-Woven Lambskin · Signature Knotted Handle",
+      "slug": "bottega-veneta-jodie-intrecciato-clutch",
+      "gender": "Women",
+      "section": "Accessories",
+      "description": "Supple calfskin-lined lambskin hand-woven in Bottega Veneta’s signature Intrecciato motif with sculpted knotted top handle.",
+      "craftsmanship": "Crafted in Veneto, Italy.",
+      "price": 2850,
+      "badge": "Italian Craft",
+      "featured": false,
+      "category": "cat_leather",
+      "subs": [
+        "sub_women_accessories"
+      ],
+      "quantity": 7,
+      "sold": 36,
+      "images": [
+        {
+          "public_id": "bvn_jd_1",
+          "url": "/images/brands/bottega-jodie.jpg"
+        }
+      ],
+      "shipping": "Yes",
+      "color": "Black",
+      "colors": [
+        "Black",
+        "Brown"
+      ],
+      "sizes": [
+        "Mini / Teen"
+      ],
+      "brand": "Bottega Veneta",
+      "specs": [
+        {
+          "label": "Brand",
+          "value": "Bottega Veneta"
+        },
+        {
+          "label": "Craft",
+          "value": "Intrecciato Lambskin"
+        }
+      ],
+      "ratings": [],
+      "createdAt": "2026-12-17T08:35:17.716Z",
+      "updatedAt": "2026-12-23T09:18:18.750Z"
+    },
+    {
+      "_id": "prd_parfum_01",
+      "sku": "TFD-PRF-1301",
+      "title": "Tom Ford Oud Wood Private Blend 100ml",
+      "subtitle": "Rare Oud, Brazilian Rosewood & Cardamom",
+      "slug": "tom-ford-oud-wood-private-blend",
+      "gender": "Unisex",
+      "section": "Accessories",
+      "description": "One of the most rare, precious, and expensive ingredients in a perfumer’s arsenal—smoky oud balanced with sandalwood, vetiver, and tonka bean.",
+      "craftsmanship": "Tom Ford Private Blend smoked glass flacon.",
+      "price": 445,
+      "badge": "Private Blend",
+      "featured": false,
+      "category": "cat_parfumerie",
+      "subs": [
+        "sub_men_accessories",
+        "sub_women_accessories"
+      ],
+      "quantity": 20,
+      "sold": 88,
+      "images": [
+        {
+          "public_id": "tfd_oud_1",
+          "url": "/images/brands/tom-ford-oud.jpg"
+        }
+      ],
+      "shipping": "Yes",
+      "color": "Brown",
+      "colors": [
+        "Brown"
+      ],
+      "sizes": [
+        "50ml",
+        "100ml"
+      ],
+      "brand": "Tom Ford",
+      "specs": [
+        {
+          "label": "Brand",
+          "value": "Tom Ford"
+        },
+        {
+          "label": "Notes",
+          "value": "Oud, Rosewood, Cardamom"
+        }
+      ],
+      "ratings": [],
+      "createdAt": "2026-12-19T08:35:17.716Z",
+      "updatedAt": "2026-12-23T09:18:18.731Z"
+    }
+  ],
+  "coupons": [
+    {
+      "_id": "cpn_vespera20",
+      "name": "VESPERA20",
+      "discount": 20,
+      "expiry": "2027-12-23T06:30:29.630Z",
+      "description": "Private Client 20% Privilege",
+      "createdAt": "2026-11-23T06:30:29.630Z"
+    },
+    {
+      "_id": "cpn_atelier15",
+      "name": "ATELIER15",
+      "discount": 15,
+      "expiry": "2027-12-23T06:30:29.630Z",
+      "description": "Atelier Welcome 15% Off",
+      "createdAt": "2026-11-28T06:30:29.630Z"
+    },
+    {
+      "_id": "cpn_privilege30",
+      "name": "PRIVILEGE30",
+      "discount": 30,
+      "expiry": "2027-12-23T06:30:29.630Z",
+      "description": "Collector Circle 30% Privilege",
+      "createdAt": "2026-12-13T06:30:29.630Z"
+    }
+  ],
+  "carts": [],
+  "orders": [
+    {
+      "_id": "ord_mxzse11p_uxh52n",
+      "orderNumber": "VSP-2026-8003",
+      "products": [
+        {
+          "product": "prd_vespera_10",
+          "title": "Velours de Nuit Botanical Elixir",
+          "image": "/images/brands/tom-ford-oud.jpg",
+          "brand": "Maison Vespera",
+          "count": 1,
+          "color": "Purple",
+          "size": "50ml",
+          "price": 360
+        }
+      ],
+      "paymentIntent": {
+        "id": "pi_vsp_mxzse116",
+        "amount": 36000,
+        "currency": "usd",
+        "displayCurrency": "INR",
+        "status": "succeeded",
+        "created": 1798009427,
+        "payment_method_types": [
+          "card"
+        ],
+        "brand": "Card •••• 4242"
+      },
+      "shippingAddress": {
+        "name": "Sahil Gondaliya",
+        "email": "sahilgondaliya87@gmail.com",
+        "number": "11",
+        "address1": "dff",
+        "address2": "11",
+        "city": "11",
+        "state": "11",
+        "zipcode": "11",
+        "country": "United States"
+      },
+      "couponCode": "",
+      "discountAmount": 0,
+      "giftWrap": true,
+      "giftMessage": "",
+      "orderStatus": "Not Processed",
+      "timeline": [
+        {
+          "status": "Not Processed",
+          "note": "Order confirmed & awaiting atelier preparation",
+          "timestamp": "2026-12-23T07:03:47.149Z"
+        }
+      ],
+      "orderdBy": "usr_mxzri5tb_v1dsw0",
+      "createdAt": "2026-12-23T07:03:47.149Z",
+      "updatedAt": "2026-12-23T07:03:47.149Z"
+    },
+    {
+      "_id": "ord_mxzs6bcu_jsfg5e",
+      "orderNumber": "VSP-2026-2087",
+      "products": [
+        {
+          "product": "prd_vespera_06",
+          "title": "Vespera Collector’s Evening Coffret",
+          "image": "/images/brands/rolex-daytona.jpg",
+          "brand": "Gucci",
+          "count": 1,
+          "color": "Black",
+          "size": "Standard",
+          "price": 6900
+        }
+      ],
+      "paymentIntent": {
+        "id": "upi_function () {\n    return prefix + (id++) + suffix\n  }",
+        "amount": 690000,
+        "currency": "usd",
+        "displayCurrency": "INR",
+        "status": "succeeded",
+        "created": 1798009067,
+        "payment_method_types": [
+          "upi"
+        ],
+        "upiId": "9825265692@upi (Google Pay)",
+        "brand": "UPI • 9825265692@upi (Google Pay)"
+      },
+      "shippingAddress": {
+        "name": "Elena Vance",
+        "email": "client@vespera.luxury",
+        "number": "+1 212 555 0194",
+        "address1": "740 Park Avenue, Suite 14B",
+        "address2": "Upper East Side",
+        "city": "New York",
+        "state": "NY",
+        "zipcode": "10021",
+        "country": "United States"
+      },
+      "couponCode": "",
+      "discountAmount": 0,
+      "giftWrap": false,
+      "giftMessage": "",
+      "orderStatus": "Processing",
+      "timeline": [
+        {
+          "status": "Processing",
+          "note": "UPI payment verified (9825265692@upi (Google Pay))",
+          "timestamp": "2026-12-23T06:57:47.262Z"
+        }
+      ],
+      "orderdBy": "usr_vespera_client_01",
+      "createdAt": "2026-12-23T06:57:47.262Z",
+      "updatedAt": "2026-12-23T06:57:47.262Z"
+    },
+    {
+      "_id": "ord_mxzrjc5q_hxciuf",
+      "orderNumber": "VSP-2026-5698",
+      "products": [
+        {
+          "product": "prd_vespera_09",
+          "title": "Nocturne Silk-Lapel Dinner Jacket",
+          "image": "/images/brands/burberry-trench.jpg",
+          "brand": "Zara",
+          "count": 1,
+          "color": "Black",
+          "size": "46",
+          "price": 2150
+        }
+      ],
+      "paymentIntent": {
+        "id": "pi_vsp_mxzrjc5i",
+        "amount": 215000,
+        "currency": "usd",
+        "status": "succeeded",
+        "created": 1798007995,
+        "payment_method_types": [
+          "card"
+        ],
+        "brand": "Card •••• 4242"
+      },
+      "shippingAddress": {
+        "name": "Sahil Gondaliya",
+        "email": "sahilgondaliya87@gmail.com",
+        "number": "11",
+        "address1": "dff",
+        "address2": "11",
+        "city": "11",
+        "state": "11",
+        "zipcode": "11",
+        "country": "United States"
+      },
+      "couponCode": "",
+      "discountAmount": 0,
+      "giftWrap": true,
+      "giftMessage": "",
+      "orderStatus": "Not Processed",
+      "timeline": [
+        {
+          "status": "Not Processed",
+          "note": "Order confirmed & awaiting atelier preparation",
+          "timestamp": "2026-12-23T06:39:55.214Z"
+        }
+      ],
+      "orderdBy": "usr_mxzri5tb_v1dsw0",
+      "createdAt": "2026-12-23T06:39:55.214Z",
+      "updatedAt": "2026-12-23T06:39:55.214Z"
+    },
+    {
+      "_id": "ord_vespera_1001",
+      "orderNumber": "VSP-2026-8412",
+      "products": [
+        {
+          "product": "prd_vespera_01",
+          "title": "Chronographe Squelette Nocturne",
+          "price": 4850,
+          "image": "/images/brands/rolex-daytona.jpg",
+          "brand": "Maison Vespera",
+          "count": 1,
+          "color": "Black",
+          "size": "40mm"
+        },
+        {
+          "product": "prd_vespera_04",
+          "title": "Ombre d’Or Extrait de Parfum",
+          "price": 420,
+          "image": "/images/brands/tom-ford-oud.jpg",
+          "brand": "Maison Vespera",
+          "count": 1,
+          "color": "Brown",
+          "size": "100ml Flacon"
+        }
+      ],
+      "paymentIntent": {
+        "id": "pi_vsp_984210_vault",
+        "amount": 421600,
+        "currency": "usd",
+        "status": "succeeded",
+        "created": 1797402629,
+        "payment_method_types": [
+          "card"
+        ],
+        "brand": "Visa •••• 4242"
+      },
+      "shippingAddress": {
+        "name": "Elena Vance",
+        "email": "client@vespera.luxury",
+        "number": "+1 212 555 0194",
+        "address1": "740 Park Avenue, Suite 14B",
+        "address2": "Upper East Side",
+        "city": "New York",
+        "state": "NY",
+        "zipcode": "10021",
+        "country": "United States"
+      },
+      "couponCode": "VESPERA20",
+      "discountAmount": 1054,
+      "giftWrap": true,
+      "giftMessage": "Complimentary Atelier Coffret Presentation",
+      "orderStatus": "Dispatched",
+      "timeline": [
+        {
+          "status": "Not Processed",
+          "note": "Order confirmed by Maison Vespera",
+          "timestamp": "2026-12-16T06:30:29.630Z"
+        },
+        {
+          "status": "Processing",
+          "note": "Quality inspection & hand-wrapping in Geneva",
+          "timestamp": "2026-12-18T06:30:29.630Z"
+        },
+        {
+          "status": "Dispatched",
+          "note": "Insured DHL Express White-Glove Courier en route",
+          "timestamp": "2026-12-21T06:30:29.630Z"
+        }
+      ],
+      "orderdBy": "usr_vespera_client_01",
+      "createdAt": "2026-12-16T06:30:29.630Z",
+      "updatedAt": "2026-12-21T06:30:29.630Z"
+    },
+    {
+      "_id": "ord_vespera_1002",
+      "orderNumber": "VSP-2026-7904",
+      "products": [
+        {
+          "product": "prd_vespera_02",
+          "title": "Palazzo Full-Grain Weekender",
+          "price": 2490,
+          "image": "/images/brands/hermes-birkin.jpg",
+          "brand": "Hermes",
+          "count": 1,
+          "color": "Black",
+          "size": "45cm Cabin"
+        }
+      ],
+      "paymentIntent": {
+        "id": "pi_vsp_773102_vault",
+        "amount": 249000,
+        "currency": "usd",
+        "status": "succeeded",
+        "created": 1796193029,
+        "payment_method_types": [
+          "card"
+        ],
+        "brand": "Amex •••• 1004"
+      },
+      "shippingAddress": {
+        "name": "Elena Vance",
+        "email": "client@vespera.luxury",
+        "number": "+1 212 555 0194",
+        "address1": "740 Park Avenue, Suite 14B",
+        "address2": "Upper East Side",
+        "city": "New York",
+        "state": "NY",
+        "zipcode": "10021",
+        "country": "United States"
+      },
+      "giftWrap": true,
+      "orderStatus": "Completed",
+      "timeline": [
+        {
+          "status": "Not Processed",
+          "note": "Order confirmed by Maison Vespera",
+          "timestamp": "2026-12-02T06:30:29.630Z"
+        },
+        {
+          "status": "Processing",
+          "note": "Florentine atelier finishing & conditioning",
+          "timestamp": "2026-12-04T06:30:29.630Z"
+        },
+        {
+          "status": "Dispatched",
+          "note": "Insured courier departed Milan hub",
+          "timestamp": "2026-12-06T06:30:29.630Z"
+        },
+        {
+          "status": "Completed",
+          "note": "Delivered & signed at residence",
+          "timestamp": "2026-12-09T06:30:29.630Z"
+        }
+      ],
+      "orderdBy": "usr_vespera_client_01",
+      "createdAt": "2026-12-02T06:30:29.630Z",
+      "updatedAt": "2026-12-09T06:30:29.630Z"
+    }
+  ],
+  "subscribers": [],
+  "catalogVersion": 6,
+  "emails": [
+    {
+      "id": "eml_mxzse11s",
+      "to": "sahilgondaliya87@gmail.com",
+      "subject": "Maison Vespera — Order Confirmation (VSP-2026-8003)",
+      "orderNumber": "VSP-2026-8003",
+      "sentAt": "2026-12-23T07:03:47.152Z",
+      "transport": "vespera-archive-outbox",
+      "deliveredLive": false,
+      "html": "\n    <div style=\"font-family:'Helvetica Neue',Arial,sans-serif;background:#0b0910;color:#f6f2ea;padding:32px 20px;\">\n      <div style=\"max-width:640px;margin:0 auto;background:#140f1d;border:1px solid rgba(217,188,140,0.3);border-radius:14px;overflow:hidden;\">\n        <div style=\"background:linear-gradient(135deg,#1d142c 0%,#0f0b17 100%);padding:28px 32px;border-bottom:1px solid rgba(217,188,140,0.2);text-align:center;\">\n          <div style=\"font-size:11px;letter-spacing:4px;color:#d9bc8c;text-transform:uppercase;\">Maison Vespera · Ahmedabad Flagship</div>\n          <h1 style=\"margin:8px 0 4px;font-size:28px;color:#f6f2ea;font-weight:500;\">Acquisition Confirmed</h1>\n          <div style=\"font-size:13px;color:#a79ab7;\">Order Reference: <strong style=\"color:#efe1c6;\">VSP-2026-8003</strong></div>\n        </div>\n\n        <div style=\"padding:28px 32px;\">\n          <p style=\"font-size:15px;color:#cfc5dc;line-height:1.6;\">\n            Dear <strong>Sahil Gondaliya</strong>,<br/>\n            Thank you for your patronage at Maison Vespera. Your acquisition is now confirmed and entering white-glove inspection at our Ahmedabad Flagship Atelier.\n          </p>\n\n          <table style=\"width:100%;border-collapse:collapse;margin:20px 0;\">\n            <thead>\n              <tr>\n                <th style=\"text-align:left;padding:10px 8px;border-bottom:1px solid #d9bc8c;font-size:11px;color:#d9bc8c;text-transform:uppercase;letter-spacing:1.5px;\">Edition</th>\n                <th style=\"text-align:center;padding:10px 8px;border-bottom:1px solid #d9bc8c;font-size:11px;color:#d9bc8c;text-transform:uppercase;letter-spacing:1.5px;\">Qty</th>\n                <th style=\"text-align:right;padding:10px 8px;border-bottom:1px solid #d9bc8c;font-size:11px;color:#d9bc8c;text-transform:uppercase;letter-spacing:1.5px;\">Amount</th>\n              </tr>\n            </thead>\n            <tbody>\n        <tr>\n          <td style=\"padding:12px 8px;border-bottom:1px solid #2b223b;color:#f6f2ea;\">\n            <strong>Velours de Nuit Botanical Elixir</strong><br/>\n            <span style=\"font-size:12px;color:#a79ab7;\">Finish: Purple · Size: 50ml</span>\n          </td>\n          <td style=\"padding:12px 8px;border-bottom:1px solid #2b223b;color:#cfc5dc;text-align:center;\">1</td>\n          <td style=\"padding:12px 8px;border-bottom:1px solid #2b223b;color:#efe1c6;text-align:right;font-weight:600;\">₹30,240</td>\n        </tr>\n      </tbody>\n          </table>\n\n          <div style=\"background:rgba(217,188,140,0.08);border:1px solid rgba(217,188,140,0.22);border-radius:10px;padding:16px 20px;margin:20px 0;\">\n            <div style=\"display:flex;justify-content:space-between;margin-bottom:6px;font-size:13px;color:#a79ab7;\">\n              <span>Payment Method:</span>\n              <strong style=\"color:#f6f2ea;\">Card •••• 4242</strong>\n            </div>\n            <div style=\"display:flex;justify-content:space-between;margin-bottom:6px;font-size:13px;color:#a79ab7;\">\n              <span>Status:</span>\n              <strong style=\"color:#44c496;\">Not Processed</strong>\n            </div>\n            <div style=\"display:flex;justify-content:space-between;font-size:16px;color:#efe1c6;margin-top:10px;padding-top:10px;border-top:1px solid rgba(217,188,140,0.18);\">\n              <span>Total Settled:</span>\n              <strong>₹30,240</strong>\n            </div>\n          </div>\n\n          <div style=\"font-size:13px;color:#a79ab7;line-height:1.7;\">\n            <strong style=\"color:#d9bc8c;\">Delivery Destination:</strong><br/>\n            Sahil Gondaliya · 11<br/>\n            dff, 11, 11, 11, 11, United States<br/>\n            <br/><em>Complimentary Velvet Coffret & Wax Seal Presentation Included</em>\n            \n          </div>\n        </div>\n\n        <div style=\"background:#0d0a13;padding:20px 32px;border-top:1px solid rgba(217,188,140,0.16);text-align:center;font-size:12px;color:#a79ab7;\">\n          Maison Vespera · Sindhu Bhavan Marg, Bodakdev, Ahmedabad, India<br/>\n          Concierge: +91 98252 65692 · concierge@vespera.luxury<br/>\n          <span style=\"color:#d9bc8c;\">Developed by Sahil Gondaliya</span>\n        </div>\n      </div>\n    </div>\n  "
+    },
+    {
+      "id": "eml_mxzs6bgb",
+      "to": "client@vespera.luxury",
+      "subject": "Maison Vespera — Order Confirmation (VSP-2026-2087)",
+      "orderNumber": "VSP-2026-2087",
+      "sentAt": "2026-12-23T06:57:47.387Z",
+      "transport": "vespera-archive-outbox",
+      "deliveredLive": false,
+      "html": "\n    <div style=\"font-family:'Helvetica Neue',Arial,sans-serif;background:#0b0910;color:#f6f2ea;padding:32px 20px;\">\n      <div style=\"max-width:640px;margin:0 auto;background:#140f1d;border:1px solid rgba(217,188,140,0.3);border-radius:14px;overflow:hidden;\">\n        <div style=\"background:linear-gradient(135deg,#1d142c 0%,#0f0b17 100%);padding:28px 32px;border-bottom:1px solid rgba(217,188,140,0.2);text-align:center;\">\n          <div style=\"font-size:11px;letter-spacing:4px;color:#d9bc8c;text-transform:uppercase;\">Maison Vespera · Ahmedabad Flagship</div>\n          <h1 style=\"margin:8px 0 4px;font-size:28px;color:#f6f2ea;font-weight:500;\">Acquisition Confirmed</h1>\n          <div style=\"font-size:13px;color:#a79ab7;\">Order Reference: <strong style=\"color:#efe1c6;\">VSP-2026-2087</strong></div>\n        </div>\n\n        <div style=\"padding:28px 32px;\">\n          <p style=\"font-size:15px;color:#cfc5dc;line-height:1.6;\">\n            Dear <strong>Elena Vance</strong>,<br/>\n            Thank you for your patronage at Maison Vespera. Your acquisition is now confirmed and entering white-glove inspection at our Ahmedabad Flagship Atelier.\n          </p>\n\n          <table style=\"width:100%;border-collapse:collapse;margin:20px 0;\">\n            <thead>\n              <tr>\n                <th style=\"text-align:left;padding:10px 8px;border-bottom:1px solid #d9bc8c;font-size:11px;color:#d9bc8c;text-transform:uppercase;letter-spacing:1.5px;\">Edition</th>\n                <th style=\"text-align:center;padding:10px 8px;border-bottom:1px solid #d9bc8c;font-size:11px;color:#d9bc8c;text-transform:uppercase;letter-spacing:1.5px;\">Qty</th>\n                <th style=\"text-align:right;padding:10px 8px;border-bottom:1px solid #d9bc8c;font-size:11px;color:#d9bc8c;text-transform:uppercase;letter-spacing:1.5px;\">Amount</th>\n              </tr>\n            </thead>\n            <tbody>\n        <tr>\n          <td style=\"padding:12px 8px;border-bottom:1px solid #2b223b;color:#f6f2ea;\">\n            <strong>Vespera Collector’s Evening Coffret</strong><br/>\n            <span style=\"font-size:12px;color:#a79ab7;\">Finish: Black · Size: Standard</span>\n          </td>\n          <td style=\"padding:12px 8px;border-bottom:1px solid #2b223b;color:#cfc5dc;text-align:center;\">1</td>\n          <td style=\"padding:12px 8px;border-bottom:1px solid #2b223b;color:#efe1c6;text-align:right;font-weight:600;\">₹5,79,600</td>\n        </tr>\n      </tbody>\n          </table>\n\n          <div style=\"background:rgba(217,188,140,0.08);border:1px solid rgba(217,188,140,0.22);border-radius:10px;padding:16px 20px;margin:20px 0;\">\n            <div style=\"display:flex;justify-content:space-between;margin-bottom:6px;font-size:13px;color:#a79ab7;\">\n              <span>Payment Method:</span>\n              <strong style=\"color:#f6f2ea;\">UPI (9825265692@upi (Google Pay))</strong>\n            </div>\n            <div style=\"display:flex;justify-content:space-between;margin-bottom:6px;font-size:13px;color:#a79ab7;\">\n              <span>Status:</span>\n              <strong style=\"color:#44c496;\">Processing</strong>\n            </div>\n            <div style=\"display:flex;justify-content:space-between;font-size:16px;color:#efe1c6;margin-top:10px;padding-top:10px;border-top:1px solid rgba(217,188,140,0.18);\">\n              <span>Total Settled:</span>\n              <strong>₹5,79,600</strong>\n            </div>\n          </div>\n\n          <div style=\"font-size:13px;color:#a79ab7;line-height:1.7;\">\n            <strong style=\"color:#d9bc8c;\">Delivery Destination:</strong><br/>\n            Elena Vance · +1 212 555 0194<br/>\n            740 Park Avenue, Suite 14B, Upper East Side, New York, NY, 10021, United States<br/>\n            \n            \n          </div>\n        </div>\n\n        <div style=\"background:#0d0a13;padding:20px 32px;border-top:1px solid rgba(217,188,140,0.16);text-align:center;font-size:12px;color:#a79ab7;\">\n          Maison Vespera · Sindhu Bhavan Marg, Bodakdev, Ahmedabad, India<br/>\n          Concierge: +91 98252 65692 · concierge@vespera.luxury<br/>\n          <span style=\"color:#d9bc8c;\">Developed by Sahil Gondaliya</span>\n        </div>\n      </div>\n    </div>\n  "
+    }
+  ],
+  "auditLogs": [
+    {
+      "_id": "aud_mxzxa2do_g219rh",
+      "timestamp": "2026-12-23T09:20:40.332Z",
+      "actorEmail": "atelier@vespera.luxury",
+      "actorName": "Sahil Gondaliya",
+      "ip": "::1",
+      "action": "AUTH_SESSION_ISSUED",
+      "target": "Admin Portal",
+      "severity": "INFO",
+      "details": "2-step authentication passed; 8h admin-portal JWT issued",
+      "requestId": "vsp_8b29d9a2d1cd"
+    },
+    {
+      "_id": "aud_mxzxa28f_b2326s",
+      "timestamp": "2026-12-23T09:20:40.143Z",
+      "actorEmail": "atelier@vespera.luxury",
+      "actorName": "Sahil Gondaliya",
+      "ip": "::1",
+      "action": "AUTH_STEP1_VERIFIED",
+      "target": "Admin MFA Gate",
+      "severity": "INFO",
+      "details": "Password verified; awaiting 6-digit Executive MFA PIN",
+      "requestId": "vsp_acab8cf239e6"
+    },
+    {
+      "_id": "aud_mxzx715d_viba00",
+      "timestamp": "2026-12-23T09:18:18.769Z",
+      "actorEmail": "atelier@vespera.luxury",
+      "actorName": "Sahil Gondaliya",
+      "ip": "::1",
+      "action": "SANDBOX_ROLLBACK_EXECUTED",
+      "target": "snap_mxzx712z_lvl6d",
+      "severity": "CRITICAL",
+      "details": "Restored 29 products + regions + workflows from \"Pre-Bulk PIM: price_pct (1 SKUs)\"",
+      "requestId": "vsp_5f29085ebe3a"
+    },
+    {
+      "_id": "aud_mxzx7133_syssq6",
+      "timestamp": "2026-12-23T09:18:18.687Z",
+      "actorEmail": "atelier@vespera.luxury",
+      "actorName": "Sahil Gondaliya",
+      "ip": "::1",
+      "action": "PIM_BULK_EDIT",
+      "target": "1 SKUs",
+      "severity": "WARN",
+      "details": "price_pct=10 (Rollback snapshot snap_mxzx712z_lvl6d saved)",
+      "requestId": "vsp_ab7ad9911ff7"
+    },
+    {
+      "_id": "aud_mxzx710d_0h5wpu",
+      "timestamp": "2026-12-23T09:18:18.589Z",
+      "actorEmail": "atelier@vespera.luxury",
+      "actorName": "Sahil Gondaliya",
+      "ip": "::1",
+      "action": "WORKFLOW_CREATED",
+      "target": "QA Temp Rule",
+      "severity": "INFO",
+      "details": "LOW_STOCK >= 3",
+      "requestId": "vsp_1d658cb8cc2e"
+    },
+    {
+      "_id": "aud_mxzx70xy_y24kqn",
+      "timestamp": "2026-12-23T09:18:18.502Z",
+      "actorEmail": "atelier@vespera.luxury",
+      "actorName": "Sahil Gondaliya",
+      "ip": "::1",
+      "action": "CSV_EXPORT_DOWNLOADED",
+      "target": "subscribers",
+      "severity": "INFO",
+      "details": "Exported subscribers.csv",
+      "requestId": "vsp_cb046dc53e0f"
+    },
+    {
+      "_id": "aud_mxzx70x3_uls60e",
+      "timestamp": "2026-12-23T09:18:18.471Z",
+      "actorEmail": "atelier@vespera.luxury",
+      "actorName": "Sahil Gondaliya",
+      "ip": "::1",
+      "action": "CSV_EXPORT_DOWNLOADED",
+      "target": "audit-logs",
+      "severity": "INFO",
+      "details": "Exported audit-logs.csv",
+      "requestId": "vsp_55bd37821ed8"
+    },
+    {
+      "_id": "aud_mxzx70wf_j343dk",
+      "timestamp": "2026-12-23T09:18:18.447Z",
+      "actorEmail": "atelier@vespera.luxury",
+      "actorName": "Sahil Gondaliya",
+      "ip": "::1",
+      "action": "CSV_EXPORT_DOWNLOADED",
+      "target": "customers",
+      "severity": "INFO",
+      "details": "Exported customers.csv",
+      "requestId": "vsp_36414715f5fd"
+    },
+    {
+      "_id": "aud_mxzx70vs_67lv4d",
+      "timestamp": "2026-12-23T09:18:18.424Z",
+      "actorEmail": "atelier@vespera.luxury",
+      "actorName": "Sahil Gondaliya",
+      "ip": "::1",
+      "action": "CSV_EXPORT_DOWNLOADED",
+      "target": "products",
+      "severity": "INFO",
+      "details": "Exported products.csv",
+      "requestId": "vsp_bcabfad2a462"
+    },
+    {
+      "_id": "aud_mxzx70v1_nop2do",
+      "timestamp": "2026-12-23T09:18:18.397Z",
+      "actorEmail": "atelier@vespera.luxury",
+      "actorName": "Sahil Gondaliya",
+      "ip": "::1",
+      "action": "CSV_EXPORT_DOWNLOADED",
+      "target": "orders",
+      "severity": "INFO",
+      "details": "Exported orders.csv",
+      "requestId": "vsp_c302be621d44"
+    },
+    {
+      "_id": "aud_mxzx70q6_2rabxq",
+      "timestamp": "2026-12-23T09:18:18.222Z",
+      "actorEmail": "atelier@vespera.luxury",
+      "actorName": "Sahil Gondaliya",
+      "ip": "::1",
+      "action": "AUTH_SESSION_ISSUED",
+      "target": "Admin Portal",
+      "severity": "INFO",
+      "details": "2-step authentication passed; 8h admin-portal JWT issued",
+      "requestId": "vsp_38c67f792953"
+    },
+    {
+      "_id": "aud_mxzx70pv_70serv",
+      "timestamp": "2026-12-23T09:18:18.211Z",
+      "actorEmail": "atelier@vespera.luxury",
+      "actorName": "Sahil Gondaliya",
+      "ip": "::1",
+      "action": "AUTH_MFA_FAILED",
+      "target": "Admin MFA Gate",
+      "severity": "WARN",
+      "details": "Invalid 6-digit security PIN (attempt 2/5)",
+      "requestId": "vsp_a505eb0b2842"
+    },
+    {
+      "_id": "aud_mxzx70p8_339mxa",
+      "timestamp": "2026-12-23T09:18:18.188Z",
+      "actorEmail": "atelier@vespera.luxury",
+      "actorName": "Sahil Gondaliya",
+      "ip": "::1",
+      "action": "AUTH_STEP1_VERIFIED",
+      "target": "Admin MFA Gate",
+      "severity": "INFO",
+      "details": "Password verified; awaiting 6-digit Executive MFA PIN",
+      "requestId": "vsp_ecacf1563d41"
+    },
+    {
+      "_id": "aud_mxzx70nm_4n9zx0",
+      "timestamp": "2026-12-23T09:18:18.130Z",
+      "actorEmail": "atelier@vespera.luxury",
+      "actorName": "System",
+      "ip": "::1",
+      "action": "AUTH_LOGIN_FAILED",
+      "target": "Admin Portal",
+      "severity": "WARN",
+      "details": "Invalid executive credentials (attempt 1/5)",
+      "requestId": "vsp_2422b6271a35"
+    },
+    {
+      "_id": "aud_mxzx42um_dwegf2",
+      "timestamp": "2026-12-23T09:16:01.006Z",
+      "actorEmail": "atelier@vespera.luxury",
+      "actorName": "Sahil Gondaliya",
+      "ip": "::1",
+      "action": "PROFILE_UPDATED",
+      "target": "atelier@vespera.luxury",
+      "severity": "INFO",
+      "details": "Updated executive profile (Sahil Gondaliya, Atelier Director)",
+      "requestId": "vsp_20f307623d61"
+    },
+    {
+      "_id": "aud_mxzx3r8p_8iz13i",
+      "timestamp": "2026-12-23T09:15:45.961Z",
+      "actorEmail": "atelier@vespera.luxury",
+      "actorName": "Sahil Gondaliya",
+      "ip": "::1",
+      "action": "AUTH_SESSION_ISSUED",
+      "target": "Admin Portal",
+      "severity": "INFO",
+      "details": "2-step authentication passed; 8h admin-portal JWT issued",
+      "requestId": "vsp_7827b27ffcf7"
+    },
+    {
+      "_id": "aud_mxzx3qzj_ilq8yd",
+      "timestamp": "2026-12-23T09:15:45.631Z",
+      "actorEmail": "atelier@vespera.luxury",
+      "actorName": "Sahil Gondaliya",
+      "ip": "::1",
+      "action": "AUTH_STEP1_VERIFIED",
+      "target": "Admin MFA Gate",
+      "severity": "INFO",
+      "details": "Password verified; awaiting 6-digit Executive MFA PIN",
+      "requestId": "vsp_a24093f1c21f"
+    },
+    {
+      "_id": "aud_mxzx3qwj_cg6v8a",
+      "timestamp": "2026-12-23T09:15:45.523Z",
+      "actorEmail": "atelier@vespera.luxury",
+      "actorName": "System",
+      "ip": "::1",
+      "action": "AUTH_LOGIN_FAILED",
+      "target": "Admin Portal",
+      "severity": "WARN",
+      "details": "Invalid executive credentials (attempt 1/5)",
+      "requestId": "vsp_1c4cb5eba4a9"
+    },
+    {
+      "_id": "aud_mxzwyb6l_xorlmu",
+      "timestamp": "2026-12-23T09:11:31.869Z",
+      "actorEmail": "atelier@vespera.luxury",
+      "actorName": "Sahil Gondaliya",
+      "ip": "::1",
+      "action": "SNAPSHOT_CREATED",
+      "target": "snap_mxzwyb6a_cvtau",
+      "severity": "INFO",
+      "details": "War Room Safety Snapshot",
+      "requestId": "vsp_1b774230c09f"
+    },
+    {
+      "_id": "aud_mxzwy9sd_x429g0",
+      "timestamp": "2026-12-23T09:11:30.061Z",
+      "actorEmail": "atelier@vespera.luxury",
+      "actorName": "Sahil Gondaliya",
+      "ip": "::1",
+      "action": "SNAPSHOT_CREATED",
+      "target": "snap_mxzwy9s0_7vmgg",
+      "severity": "INFO",
+      "details": "War Room Safety Snapshot",
+      "requestId": "vsp_3952fafe8ef2"
+    },
+    {
+      "_id": "aud_mxzwpxqm_vc4oe9",
+      "timestamp": "2026-12-23T09:05:01.198Z",
+      "actorEmail": "atelier@vespera.luxury",
+      "actorName": "Sahil Gondaliya",
+      "ip": "::1",
+      "action": "FINANCE_RECON_RUN",
+      "target": "Global Gateways",
+      "severity": "INFO",
+      "details": "BALANCED (orders=5, variance=$0)",
+      "requestId": "vsp_6c576dafcc13"
+    },
+    {
+      "_id": "aud_mxzwnd0a_bz2iye",
+      "timestamp": "2026-12-23T09:03:01.018Z",
+      "actorEmail": "atelier@vespera.luxury",
+      "actorName": "Sahil Gondaliya",
+      "ip": "::1",
+      "action": "SANDBOX_ROLLBACK_EXECUTED",
+      "target": "snap_mxzwncxr_lpeg0",
+      "severity": "CRITICAL",
+      "details": "Restored 29 products + regions + workflows from \"Pre-Bulk PIM: price_pct (1 SKUs)\"",
+      "requestId": "vsp_93d2d8e397f7"
+    },
+    {
+      "_id": "aud_mxzwncxw_pcpykz",
+      "timestamp": "2026-12-23T09:03:00.932Z",
+      "actorEmail": "atelier@vespera.luxury",
+      "actorName": "Sahil Gondaliya",
+      "ip": "::1",
+      "action": "PIM_BULK_EDIT",
+      "target": "1 SKUs",
+      "severity": "WARN",
+      "details": "price_pct=5 (Rollback snapshot snap_mxzwncxr_lpeg0 saved)",
+      "requestId": "vsp_86f3ecfa7109"
+    },
+    {
+      "_id": "aud_mxzwncvy_ueemkt",
+      "timestamp": "2026-12-23T09:03:00.862Z",
+      "actorEmail": "atelier@vespera.luxury",
+      "actorName": "Sahil Gondaliya",
+      "ip": "::1",
+      "action": "WORKFLOW_ENGINE_RUN",
+      "target": "4 rules",
+      "severity": "WARN",
+      "details": "2 rule(s) matched live telemetry",
+      "requestId": "vsp_89c93f235632"
+    },
+    {
+      "_id": "aud_mxzwncuo_5ip4t0",
+      "timestamp": "2026-12-23T09:03:00.816Z",
+      "actorEmail": "atelier@vespera.luxury",
+      "actorName": "Sahil Gondaliya",
+      "ip": "::1",
+      "action": "FINANCE_RECON_RUN",
+      "target": "Global Gateways",
+      "severity": "INFO",
+      "details": "BALANCED (orders=5, variance=$0)",
+      "requestId": "vsp_26ab5aaf8d15"
+    },
+    {
+      "_id": "aud_mxzwnctm_78xbep",
+      "timestamp": "2026-12-23T09:03:00.778Z",
+      "actorEmail": "atelier@vespera.luxury",
+      "actorName": "Sahil Gondaliya",
+      "ip": "::1",
+      "action": "OMS_AUTO_ROUTE_EXECUTED",
+      "target": "Global Hubs",
+      "severity": "INFO",
+      "details": "Auto-routed 5 active order(s) across 4 hubs",
+      "requestId": "vsp_16a97e2e8653"
+    },
+    {
+      "_id": "aud_mxzwncqk_czs9g1",
+      "timestamp": "2026-12-23T09:03:00.668Z",
+      "actorEmail": "atelier@vespera.luxury",
+      "actorName": "Sahil Gondaliya",
+      "ip": "::1",
+      "action": "AUTH_SESSION_ISSUED",
+      "target": "Admin Portal",
+      "severity": "INFO",
+      "details": "2-step authentication passed; 8h admin-portal JWT issued",
+      "requestId": "vsp_1a405624a5a9"
+    },
+    {
+      "_id": "aud_mxzwncl0_8g0aqv",
+      "timestamp": "2026-12-23T09:03:00.468Z",
+      "actorEmail": "atelier@vespera.luxury",
+      "actorName": "Sahil Gondaliya",
+      "ip": "::1",
+      "action": "AUTH_STEP1_VERIFIED",
+      "target": "Admin MFA Gate",
+      "severity": "INFO",
+      "details": "Password verified; awaiting 6-digit Executive MFA PIN",
+      "requestId": "vsp_f32131301f30"
+    },
+    {
+      "_id": "aud_mxzwcxak_vcbegm",
+      "timestamp": "2026-12-23T08:54:54.092Z",
+      "actorEmail": "atelier@vespera.luxury",
+      "actorName": "Sahil Gondaliya",
+      "ip": "::1",
+      "action": "AUTH_SESSION_ISSUED",
+      "target": "Admin Portal",
+      "severity": "INFO",
+      "details": "2-step authentication passed; 8h admin-portal JWT issued",
+      "requestId": "vsp_ac22ded6d050"
+    },
+    {
+      "_id": "aud_mxzwcrj6_paa83g",
+      "timestamp": "2026-12-23T08:54:46.626Z",
+      "actorEmail": "atelier@vespera.luxury",
+      "actorName": "Sahil Gondaliya",
+      "ip": "::1",
+      "action": "AUTH_STEP1_VERIFIED",
+      "target": "Admin MFA Gate",
+      "severity": "INFO",
+      "details": "Password verified; awaiting 6-digit Executive MFA PIN",
+      "requestId": "vsp_9e7252fb749b"
+    },
+    {
+      "_id": "aud_mxzwbquq_1v92vl",
+      "timestamp": "2026-12-23T08:53:59.090Z",
+      "actorEmail": "sahilgondaliya7804@gmail.com",
+      "actorName": "System",
+      "ip": "::1",
+      "action": "AUTH_LOGIN_FAILED",
+      "target": "Admin Portal",
+      "severity": "WARN",
+      "details": "Invalid executive credentials (attempt 1/5)",
+      "requestId": "vsp_fd2b62b1121a"
+    },
+    {
+      "_id": "aud_mxzw9t5i_ninv2n",
+      "timestamp": "2026-12-23T08:52:28.758Z",
+      "actorEmail": "atelier@vespera.luxury",
+      "actorName": "Sahil Gondaliya",
+      "ip": "::1",
+      "action": "CSV_EXPORT_DOWNLOADED",
+      "target": "products",
+      "severity": "INFO",
+      "details": "Exported products.csv",
+      "requestId": "vsp_c7fd0a1af41c"
+    },
+    {
+      "_id": "aud_mxzw9t0x_gxk3wq",
+      "timestamp": "2026-12-23T08:52:28.593Z",
+      "actorEmail": "atelier@vespera.luxury",
+      "actorName": "Sahil Gondaliya",
+      "ip": "::1",
+      "action": "AUTH_SESSION_ISSUED",
+      "target": "Admin Portal",
+      "severity": "INFO",
+      "details": "2-step authentication passed; 8h admin-portal JWT issued",
+      "requestId": "vsp_c0893e4cd1e8"
+    },
+    {
+      "_id": "aud_mxzw9t0n_gtwrtm",
+      "timestamp": "2026-12-23T08:52:28.583Z",
+      "actorEmail": "atelier@vespera.luxury",
+      "actorName": "Sahil Gondaliya",
+      "ip": "::1",
+      "action": "AUTH_MFA_FAILED",
+      "target": "Admin MFA Gate",
+      "severity": "WARN",
+      "details": "Invalid 6-digit security PIN (attempt 1/5)",
+      "requestId": "vsp_54798cca6f7c"
+    },
+    {
+      "_id": "aud_mxzw9sz9_hwwu76",
+      "timestamp": "2026-12-23T08:52:28.533Z",
+      "actorEmail": "atelier@vespera.luxury",
+      "actorName": "Sahil Gondaliya",
+      "ip": "::1",
+      "action": "AUTH_STEP1_VERIFIED",
+      "target": "Admin MFA Gate",
+      "severity": "INFO",
+      "details": "Password verified; awaiting 6-digit Executive MFA PIN",
+      "requestId": "vsp_72506d1021c9"
+    }
+  ]
+}

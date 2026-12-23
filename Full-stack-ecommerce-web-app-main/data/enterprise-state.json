@@ -1,0 +1,2008 @@
+{
+  "version": 1,
+  "regions": [
+    {
+      "code": "IN",
+      "name": "India Flagship",
+      "city": "Ahmedabad",
+      "currency": "INR",
+      "fxRate": 84,
+      "taxType": "GST",
+      "taxRate": 18,
+      "taxBreakdown": "CGST 9% + SGST 9% / IGST 18%",
+      "hsnDefault": "9101 / 6203",
+      "storefrontUrl": "http://localhost:8000",
+      "active": true,
+      "sharePct": 44,
+      "dutyFreeThresholdUsd": 0
+    },
+    {
+      "code": "EU",
+      "name": "European Union",
+      "city": "Milan",
+      "currency": "EUR",
+      "fxRate": 0.92,
+      "taxType": "VAT",
+      "taxRate": 22,
+      "taxBreakdown": "Italy Standard IVA 22% (Reverse-charge B2B)",
+      "hsnDefault": "EU-CN 9101.21",
+      "storefrontUrl": "https://eu.vespera.luxury",
+      "active": true,
+      "sharePct": 22,
+      "dutyFreeThresholdUsd": 165
+    },
+    {
+      "code": "UK",
+      "name": "United Kingdom",
+      "city": "London",
+      "currency": "GBP",
+      "fxRate": 0.79,
+      "taxType": "VAT",
+      "taxRate": 20,
+      "taxBreakdown": "UK Standard VAT 20%",
+      "hsnDefault": "UK-HS 9101.21",
+      "storefrontUrl": "https://uk.vespera.luxury",
+      "active": true,
+      "sharePct": 14,
+      "dutyFreeThresholdUsd": 170
+    },
+    {
+      "code": "AE",
+      "name": "Middle East",
+      "city": "Dubai",
+      "currency": "AED",
+      "fxRate": 3.67,
+      "taxType": "VAT",
+      "taxRate": 5,
+      "taxBreakdown": "UAE Federal VAT 5%",
+      "hsnDefault": "GCC-9101",
+      "storefrontUrl": "https://me.vespera.luxury",
+      "active": true,
+      "sharePct": 12,
+      "dutyFreeThresholdUsd": 270
+    },
+    {
+      "code": "US",
+      "name": "North America",
+      "city": "New York",
+      "currency": "USD",
+      "fxRate": 1,
+      "taxType": "Sales Tax",
+      "taxRate": 8.875,
+      "taxBreakdown": "NY State 4% + NYC 4.5% + MCTD 0.375%",
+      "hsnDefault": "HTS 9101.21.80",
+      "storefrontUrl": "https://us.vespera.luxury",
+      "active": true,
+      "sharePct": 8,
+      "dutyFreeThresholdUsd": 800
+    }
+  ],
+  "warehouses": [
+    {
+      "id": "AMD-01",
+      "name": "Ahmedabad Flagship Vault",
+      "region": "IN",
+      "city": "Ahmedabad, India",
+      "courier": "Blue Dart Apex Armored",
+      "slaHours": 24,
+      "capacity": 180,
+      "occupied": 124,
+      "temperatureControl": "20°C / 45% RH",
+      "status": "OPERATIONAL"
+    },
+    {
+      "id": "MIL-02",
+      "name": "Milan Atelier Distribution",
+      "region": "EU",
+      "city": "Milan, Italy",
+      "courier": "DHL Express Luxe",
+      "slaHours": 36,
+      "capacity": 220,
+      "occupied": 148,
+      "temperatureControl": "19°C / 42% RH",
+      "status": "OPERATIONAL"
+    },
+    {
+      "id": "LON-03",
+      "name": "London Mayfair Bonded Hub",
+      "region": "UK",
+      "city": "London, UK",
+      "courier": "Brink’s Global Services",
+      "slaHours": 24,
+      "capacity": 120,
+      "occupied": 74,
+      "temperatureControl": "19°C / 44% RH",
+      "status": "OPERATIONAL"
+    },
+    {
+      "id": "DXB-04",
+      "name": "Dubai DIFC Freezone Vault",
+      "region": "AE",
+      "city": "Dubai, UAE",
+      "courier": "FedEx Custom Critical",
+      "slaHours": 18,
+      "capacity": 150,
+      "occupied": 88,
+      "temperatureControl": "21°C / 40% RH",
+      "status": "OPERATIONAL"
+    }
+  ],
+  "orderRouting": {
+    "ord_mxzse11p_uxh52n": {
+      "region": "US",
+      "warehouseId": "AMD-01",
+      "courier": "Blue Dart Apex Armored",
+      "mode": "AUTO-ROUTED",
+      "routedAt": "2026-12-23T09:03:00.776Z"
+    },
+    "ord_mxzs6bcu_jsfg5e": {
+      "region": "US",
+      "warehouseId": "AMD-01",
+      "courier": "Blue Dart Apex Armored",
+      "mode": "AUTO-ROUTED",
+      "routedAt": "2026-12-23T09:03:00.776Z"
+    },
+    "ord_mxzrjc5q_hxciuf": {
+      "region": "US",
+      "warehouseId": "AMD-01",
+      "courier": "Blue Dart Apex Armored",
+      "mode": "AUTO-ROUTED",
+      "routedAt": "2026-12-23T09:03:00.776Z"
+    },
+    "ord_vespera_1001": {
+      "region": "US",
+      "warehouseId": "AMD-01",
+      "courier": "Blue Dart Apex Armored",
+      "mode": "AUTO-ROUTED",
+      "routedAt": "2026-12-23T09:03:00.776Z"
+    },
+    "ord_vespera_1002": {
+      "region": "US",
+      "warehouseId": "AMD-01",
+      "courier": "Blue Dart Apex Armored",
+      "mode": "AUTO-ROUTED",
+      "routedAt": "2026-12-23T09:03:00.776Z"
+    }
+  },
+  "reconciliationRuns": [
+    {
+      "id": "rec_mxzwpxqh_bivxn",
+      "runAt": "2026-12-23T09:05:01.193Z",
+      "actor": "atelier@vespera.luxury",
+      "status": "BALANCED",
+      "varianceUsd": 0,
+      "ordersChecked": 5,
+      "note": "Checked 4 payment rails against ledger."
+    },
+    {
+      "id": "rec_mxzwncum_jl0xf",
+      "runAt": "2026-12-23T09:03:00.814Z",
+      "actor": "atelier@vespera.luxury",
+      "status": "BALANCED",
+      "varianceUsd": 0,
+      "ordersChecked": 5,
+      "note": "Checked 4 payment rails against ledger."
+    },
+    {
+      "id": "rec_mxzwncr3_s33x9",
+      "runAt": "2026-12-23T09:03:00.687Z",
+      "actor": "system@vespera.luxury",
+      "status": "BALANCED",
+      "varianceUsd": 0,
+      "ordersChecked": 0,
+      "note": "Initial automated gateway ledger baseline established."
+    }
+  ],
+  "workflows": [
+    {
+      "id": "wf_low_stock",
+      "name": "Low-Stock Restock Escalation",
+      "enabled": true,
+      "triggerType": "LOW_STOCK",
+      "threshold": 5,
+      "actionLabel": "Flag SKU & log WARN audit alert",
+      "executions": 1,
+      "lastTriggeredAt": "2026-12-23T09:03:00.860Z",
+      "createdAt": "2026-12-23T09:03:00.687Z"
+    },
+    {
+      "id": "wf_high_value_vip",
+      "name": "High-Value Armored Courier Upgrade",
+      "enabled": true,
+      "triggerType": "HIGH_VALUE_ORDER",
+      "threshold": 10000,
+      "actionLabel": "Route via Armored Vault & tag VIP White-Glove",
+      "executions": 0,
+      "lastTriggeredAt": null,
+      "createdAt": "2026-12-23T09:03:00.687Z"
+    },
+    {
+      "id": "wf_security_soc",
+      "name": "SOC Brute-Force Anomaly Alert",
+      "enabled": true,
+      "triggerType": "AUTH_ANOMALY",
+      "threshold": 2,
+      "actionLabel": "Escalate CRITICAL SOC alert & review IP",
+      "executions": 1,
+      "lastTriggeredAt": "2026-12-23T09:03:00.860Z",
+      "createdAt": "2026-12-23T09:03:00.687Z"
+    },
+    {
+      "id": "wf_sla_breach",
+      "name": "48h Fulfillment SLA Guard",
+      "enabled": true,
+      "triggerType": "STALE_ORDER",
+      "threshold": 48,
+      "actionLabel": "Highlight order in War Room escalation queue",
+      "executions": 0,
+      "lastTriggeredAt": null,
+      "createdAt": "2026-12-23T09:03:00.687Z"
+    }
+  ],
+  "rolesMatrix": [
+    {
+      "role": "Super Admin",
+      "code": "super_admin",
+      "description": "Full sovereign authority across global storefronts, security, rollbacks & tax.",
+      "permissions": {
+        "overview": true,
+        "warroom": true,
+        "oms": true,
+        "pim": true,
+        "tax": true,
+        "reconciliation": true,
+        "copilot": true,
+        "workflows": true,
+        "snapshots": true,
+        "rbac": true,
+        "audit": true
+      }
+    },
+    {
+      "role": "Regional Ops Manager",
+      "code": "ops_manager",
+      "description": "Manages fulfillment hubs, auto-routing, orders, and regional inventory.",
+      "permissions": {
+        "overview": true,
+        "warroom": true,
+        "oms": true,
+        "pim": true,
+        "tax": false,
+        "reconciliation": false,
+        "copilot": true,
+        "workflows": true,
+        "snapshots": false,
+        "rbac": false,
+        "audit": false
+      }
+    },
+    {
+      "role": "Finance Controller",
+      "code": "finance",
+      "description": "Controls GST/VAT rules, payment gateway reconciliation, and exports.",
+      "permissions": {
+        "overview": true,
+        "warroom": false,
+        "oms": false,
+        "pim": false,
+        "tax": true,
+        "reconciliation": true,
+        "copilot": true,
+        "workflows": false,
+        "snapshots": false,
+        "rbac": false,
+        "audit": true
+      }
+    },
+    {
+      "role": "PIM Merchandiser",
+      "code": "merchandiser",
+      "description": "Localized catalog edits, bulk pricing, imagery, and taxonomy.",
+      "permissions": {
+        "overview": true,
+        "warroom": false,
+        "oms": false,
+        "pim": true,
+        "tax": false,
+        "reconciliation": false,
+        "copilot": true,
+        "workflows": false,
+        "snapshots": true,
+        "rbac": false,
+        "audit": false
+      }
+    },
+    {
+      "role": "Security SOC Analyst",
+      "code": "soc_analyst",
+      "description": "Monitors audit streams, brute-force lockouts, RBAC drift, and rollback health.",
+      "permissions": {
+        "overview": true,
+        "warroom": true,
+        "oms": false,
+        "pim": false,
+        "tax": false,
+        "reconciliation": false,
+        "copilot": true,
+        "workflows": true,
+        "snapshots": true,
+        "rbac": true,
+        "audit": true
+      }
+    }
+  ],
+  "snapshots": [
+    {
+      "id": "snap_mxzx712z_lvl6d",
+      "label": "Pre-Bulk PIM: price_pct (1 SKUs)",
+      "createdAt": "2026-12-23T09:18:18.683Z",
+      "actorEmail": "atelier@vespera.luxury",
+      "productCount": 29,
+      "regionCount": 5,
+      "workflowCount": 4,
+      "data": {
+        "products": [
+          {
+            "slug": "rolex-cosmograph-daytona-everose",
+            "title": "Rolex Cosmograph Daytona Everose",
+            "price": 38500,
+            "quantity": 3,
+            "featured": true,
+            "badge": "Rolex Flagship"
+          },
+          {
+            "slug": "valentino-sculpted-silk-cady-evening-gown",
+            "title": "Valentino V-Logo Crepe Couture Dress",
+            "price": 4650,
+            "quantity": 4,
+            "featured": true,
+            "badge": "Haute Couture Edit"
+          },
+          {
+            "slug": "christian-louboutin-so-kate-100-pumps",
+            "title": "Christian Louboutin So Kate 100 Pumps",
+            "price": 895,
+            "quantity": 10,
+            "featured": true,
+            "badge": "Iconic Red Sole"
+          },
+          {
+            "slug": "hermes-birkin-30-togo-noir",
+            "title": "Hermès Birkin 30 Togo Leather Noir",
+            "price": 24500,
+            "quantity": 2,
+            "featured": true,
+            "badge": "Collector Vault"
+          },
+          {
+            "slug": "patek-philippe-nautilus-rose-gold",
+            "title": "Patek Philippe Nautilus Rose Gold",
+            "price": 94000,
+            "quantity": 2,
+            "featured": true,
+            "badge": "Haute Horlogerie"
+          },
+          {
+            "slug": "tom-ford-oconnor-silk-lapel-tuxedo",
+            "title": "Tom Ford O’Connor Silk-Lapel Tuxedo",
+            "price": 5800,
+            "quantity": 5,
+            "featured": true,
+            "badge": "Black-Tie Icon"
+          },
+          {
+            "slug": "berluti-alessandro-wholecut-oxfords",
+            "title": "Berluti Alessandro Wholecut Venezia Oxfords",
+            "price": 2350,
+            "quantity": 7,
+            "featured": true,
+            "badge": "Paris Bespoke"
+          },
+          {
+            "slug": "omega-speedmaster-moonwatch-master",
+            "title": "Omega Speedmaster Moonwatch Master",
+            "price": 7800,
+            "quantity": 8,
+            "featured": false,
+            "badge": "Iconic Heritage"
+          },
+          {
+            "slug": "burberry-kensington-cashmere-trench",
+            "title": "Burberry Kensington Cashmere Trench Coat",
+            "price": 3450,
+            "quantity": 6,
+            "featured": true,
+            "badge": "Heritage Icon"
+          },
+          {
+            "slug": "cartier-panthere-18k-gold-watch",
+            "title": "Cartier Panthère 18K Yellow Gold Watch",
+            "price": 26800,
+            "quantity": 4,
+            "featured": false,
+            "badge": "Jewelry Watch"
+          },
+          {
+            "slug": "ralph-lauren-purple-label-cashmere-polo",
+            "title": "Ralph Lauren Purple Label Cashmere Polo",
+            "price": 980,
+            "quantity": 14,
+            "featured": false,
+            "badge": "Purple Label"
+          },
+          {
+            "slug": "louis-vuitton-keepall-50-eclipse",
+            "title": "Louis Vuitton Keepall 50 Monogram Eclipse",
+            "price": 2790,
+            "quantity": 8,
+            "featured": false,
+            "badge": "Travel Icon"
+          },
+          {
+            "slug": "dior-bar-pleated-silk-midi-dress",
+            "title": "Dior Bar Silhouette Pleated Silk Midi Dress",
+            "price": 4200,
+            "quantity": 5,
+            "featured": false,
+            "badge": "Paris Runway"
+          },
+          {
+            "slug": "jimmy-choo-saeda-crystal-ankle-heels",
+            "title": "Jimmy Choo Saeda Crystal-Ankle Satin Heels",
+            "price": 1095,
+            "quantity": 8,
+            "featured": false,
+            "badge": "Bridal & Gala"
+          },
+          {
+            "slug": "tom-ford-oud-wood-private-blend",
+            "title": "Tom Ford Oud Wood Private Blend 100ml",
+            "price": 445,
+            "quantity": 20,
+            "featured": false,
+            "badge": "Private Blend"
+          },
+          {
+            "slug": "prada-renylon-poplin-overshirt",
+            "title": "Prada Re-Nylon & Poplin Luxury Overshirt",
+            "price": 1350,
+            "quantity": 9,
+            "featured": false,
+            "badge": "Milan Runway"
+          },
+          {
+            "slug": "cartier-santos-titanium-sunglasses",
+            "title": "Cartier Santos Titanium & Gold Sunglasses",
+            "price": 1180,
+            "quantity": 11,
+            "featured": false,
+            "badge": "Cartier Eyewear"
+          },
+          {
+            "slug": "chanel-cashmere-pearl-button-cardigan",
+            "title": "Chanel Cashmere & Pearl-Button Cardigan",
+            "price": 3490,
+            "quantity": 6,
+            "featured": false,
+            "badge": "Rue Cambon"
+          },
+          {
+            "slug": "burberry-waterloo-long-cashmere-coat",
+            "title": "Burberry Waterloo Long Cashmere Coat",
+            "price": 3650,
+            "quantity": 5,
+            "featured": false,
+            "badge": "Winter Signature"
+          },
+          {
+            "slug": "zegna-oasi-cashmere-pleated-trousers",
+            "title": "Zegna Oasi Cashmere Pleated Trousers",
+            "price": 1290,
+            "quantity": 12,
+            "featured": false,
+            "badge": "Sartorial"
+          },
+          {
+            "slug": "gucci-horsebit-1953-loafers",
+            "title": "Gucci Horsebit 1953 Italian Loafers",
+            "price": 1050,
+            "quantity": 13,
+            "featured": false,
+            "badge": "Bestseller"
+          },
+          {
+            "slug": "saint-laurent-grain-de-poudre-trousers",
+            "title": "Saint Laurent Grain de Poudre Tailored Trousers",
+            "price": 1490,
+            "quantity": 10,
+            "featured": false,
+            "badge": "Le Smoking"
+          },
+          {
+            "slug": "bottega-veneta-jodie-intrecciato-clutch",
+            "title": "Bottega Veneta Jodie Intrecciato Clutch",
+            "price": 2850,
+            "quantity": 7,
+            "featured": false,
+            "badge": "Italian Craft"
+          },
+          {
+            "slug": "tom-ford-shelton-slim-wool-trousers",
+            "title": "Tom Ford Shelton Slim Wool Trousers",
+            "price": 1450,
+            "quantity": 10,
+            "featured": false,
+            "badge": "Bestseller"
+          },
+          {
+            "slug": "dior-silk-crepe-atelier-blouse",
+            "title": "Dior Silk Crêpe de Chine Atelier Blouse",
+            "price": 1750,
+            "quantity": 9,
+            "featured": false,
+            "badge": "New Arrival"
+          },
+          {
+            "slug": "tom-ford-atticus-cashmere-overcoat",
+            "title": "Tom Ford Atticus Double-Faced Cashmere Overcoat",
+            "price": 4950,
+            "quantity": 4,
+            "featured": false,
+            "badge": "Atelier Exclusive"
+          },
+          {
+            "slug": "gucci-gg-jacquard-silk-palazzo-pants",
+            "title": "Gucci GG Jacquard Silk Palazzo Pants",
+            "price": 1620,
+            "quantity": 8,
+            "featured": false,
+            "badge": "Resort Edit"
+          },
+          {
+            "slug": "zegna-torino-silk-wool-evening-suit",
+            "title": "Zegna Torino Silk-Wool Evening Suit",
+            "price": 4100,
+            "quantity": 7,
+            "featured": false,
+            "badge": "Milan Tailoring"
+          },
+          {
+            "slug": "prada-double-breasted-wool-atelier-coat",
+            "title": "Prada Double-Breasted Virgin Wool Atelier Coat",
+            "price": 3900,
+            "quantity": 6,
+            "featured": false,
+            "badge": "Milan Runway"
+          }
+        ],
+        "regions": [
+          {
+            "code": "IN",
+            "name": "India Flagship",
+            "city": "Ahmedabad",
+            "currency": "INR",
+            "fxRate": 84,
+            "taxType": "GST",
+            "taxRate": 18,
+            "taxBreakdown": "CGST 9% + SGST 9% / IGST 18%",
+            "hsnDefault": "9101 / 6203",
+            "storefrontUrl": "http://localhost:8000",
+            "active": true,
+            "sharePct": 44,
+            "dutyFreeThresholdUsd": 0
+          },
+          {
+            "code": "EU",
+            "name": "European Union",
+            "city": "Milan",
+            "currency": "EUR",
+            "fxRate": 0.92,
+            "taxType": "VAT",
+            "taxRate": 22,
+            "taxBreakdown": "Italy Standard IVA 22% (Reverse-charge B2B)",
+            "hsnDefault": "EU-CN 9101.21",
+            "storefrontUrl": "https://eu.vespera.luxury",
+            "active": true,
+            "sharePct": 22,
+            "dutyFreeThresholdUsd": 165
+          },
+          {
+            "code": "UK",
+            "name": "United Kingdom",
+            "city": "London",
+            "currency": "GBP",
+            "fxRate": 0.79,
+            "taxType": "VAT",
+            "taxRate": 20,
+            "taxBreakdown": "UK Standard VAT 20%",
+            "hsnDefault": "UK-HS 9101.21",
+            "storefrontUrl": "https://uk.vespera.luxury",
+            "active": true,
+            "sharePct": 14,
+            "dutyFreeThresholdUsd": 170
+          },
+          {
+            "code": "AE",
+            "name": "Middle East",
+            "city": "Dubai",
+            "currency": "AED",
+            "fxRate": 3.67,
+            "taxType": "VAT",
+            "taxRate": 5,
+            "taxBreakdown": "UAE Federal VAT 5%",
+            "hsnDefault": "GCC-9101",
+            "storefrontUrl": "https://me.vespera.luxury",
+            "active": true,
+            "sharePct": 12,
+            "dutyFreeThresholdUsd": 270
+          },
+          {
+            "code": "US",
+            "name": "North America",
+            "city": "New York",
+            "currency": "USD",
+            "fxRate": 1,
+            "taxType": "Sales Tax",
+            "taxRate": 8.875,
+            "taxBreakdown": "NY State 4% + NYC 4.5% + MCTD 0.375%",
+            "hsnDefault": "HTS 9101.21.80",
+            "storefrontUrl": "https://us.vespera.luxury",
+            "active": true,
+            "sharePct": 8,
+            "dutyFreeThresholdUsd": 800
+          }
+        ],
+        "workflows": [
+          {
+            "id": "wf_low_stock",
+            "name": "Low-Stock Restock Escalation",
+            "enabled": true,
+            "triggerType": "LOW_STOCK",
+            "threshold": 5,
+            "actionLabel": "Flag SKU & log WARN audit alert",
+            "executions": 1,
+            "lastTriggeredAt": "2026-12-23T09:03:00.860Z",
+            "createdAt": "2026-12-23T09:03:00.687Z"
+          },
+          {
+            "id": "wf_high_value_vip",
+            "name": "High-Value Armored Courier Upgrade",
+            "enabled": true,
+            "triggerType": "HIGH_VALUE_ORDER",
+            "threshold": 10000,
+            "actionLabel": "Route via Armored Vault & tag VIP White-Glove",
+            "executions": 0,
+            "lastTriggeredAt": null,
+            "createdAt": "2026-12-23T09:03:00.687Z"
+          },
+          {
+            "id": "wf_security_soc",
+            "name": "SOC Brute-Force Anomaly Alert",
+            "enabled": true,
+            "triggerType": "AUTH_ANOMALY",
+            "threshold": 2,
+            "actionLabel": "Escalate CRITICAL SOC alert & review IP",
+            "executions": 1,
+            "lastTriggeredAt": "2026-12-23T09:03:00.860Z",
+            "createdAt": "2026-12-23T09:03:00.687Z"
+          },
+          {
+            "id": "wf_sla_breach",
+            "name": "48h Fulfillment SLA Guard",
+            "enabled": true,
+            "triggerType": "STALE_ORDER",
+            "threshold": 48,
+            "actionLabel": "Highlight order in War Room escalation queue",
+            "executions": 0,
+            "lastTriggeredAt": null,
+            "createdAt": "2026-12-23T09:03:00.687Z"
+          }
+        ],
+        "warehouses": [
+          {
+            "id": "AMD-01",
+            "name": "Ahmedabad Flagship Vault",
+            "region": "IN",
+            "city": "Ahmedabad, India",
+            "courier": "Blue Dart Apex Armored",
+            "slaHours": 24,
+            "capacity": 180,
+            "occupied": 124,
+            "temperatureControl": "20°C / 45% RH",
+            "status": "OPERATIONAL"
+          },
+          {
+            "id": "MIL-02",
+            "name": "Milan Atelier Distribution",
+            "region": "EU",
+            "city": "Milan, Italy",
+            "courier": "DHL Express Luxe",
+            "slaHours": 36,
+            "capacity": 220,
+            "occupied": 148,
+            "temperatureControl": "19°C / 42% RH",
+            "status": "OPERATIONAL"
+          },
+          {
+            "id": "LON-03",
+            "name": "London Mayfair Bonded Hub",
+            "region": "UK",
+            "city": "London, UK",
+            "courier": "Brink’s Global Services",
+            "slaHours": 24,
+            "capacity": 120,
+            "occupied": 74,
+            "temperatureControl": "19°C / 44% RH",
+            "status": "OPERATIONAL"
+          },
+          {
+            "id": "DXB-04",
+            "name": "Dubai DIFC Freezone Vault",
+            "region": "AE",
+            "city": "Dubai, UAE",
+            "courier": "FedEx Custom Critical",
+            "slaHours": 18,
+            "capacity": 150,
+            "occupied": 88,
+            "temperatureControl": "21°C / 40% RH",
+            "status": "OPERATIONAL"
+          }
+        ]
+      }
+    },
+    {
+      "id": "snap_mxzwyb6a_cvtau",
+      "label": "War Room Safety Snapshot",
+      "createdAt": "2026-12-23T09:11:31.858Z",
+      "actorEmail": "atelier@vespera.luxury",
+      "productCount": 29,
+      "regionCount": 5,
+      "workflowCount": 4,
+      "data": {
+        "products": [
+          {
+            "slug": "rolex-cosmograph-daytona-everose",
+            "title": "Rolex Cosmograph Daytona Everose",
+            "price": 38500,
+            "quantity": 3,
+            "featured": true,
+            "badge": "Rolex Flagship"
+          },
+          {
+            "slug": "valentino-sculpted-silk-cady-evening-gown",
+            "title": "Valentino V-Logo Crepe Couture Dress",
+            "price": 4650,
+            "quantity": 4,
+            "featured": true,
+            "badge": "Haute Couture Edit"
+          },
+          {
+            "slug": "christian-louboutin-so-kate-100-pumps",
+            "title": "Christian Louboutin So Kate 100 Pumps",
+            "price": 895,
+            "quantity": 10,
+            "featured": true,
+            "badge": "Iconic Red Sole"
+          },
+          {
+            "slug": "hermes-birkin-30-togo-noir",
+            "title": "Hermès Birkin 30 Togo Leather Noir",
+            "price": 24500,
+            "quantity": 2,
+            "featured": true,
+            "badge": "Collector Vault"
+          },
+          {
+            "slug": "patek-philippe-nautilus-rose-gold",
+            "title": "Patek Philippe Nautilus Rose Gold",
+            "price": 94000,
+            "quantity": 2,
+            "featured": true,
+            "badge": "Haute Horlogerie"
+          },
+          {
+            "slug": "tom-ford-oconnor-silk-lapel-tuxedo",
+            "title": "Tom Ford O’Connor Silk-Lapel Tuxedo",
+            "price": 5800,
+            "quantity": 5,
+            "featured": true,
+            "badge": "Black-Tie Icon"
+          },
+          {
+            "slug": "berluti-alessandro-wholecut-oxfords",
+            "title": "Berluti Alessandro Wholecut Venezia Oxfords",
+            "price": 2350,
+            "quantity": 7,
+            "featured": true,
+            "badge": "Paris Bespoke"
+          },
+          {
+            "slug": "omega-speedmaster-moonwatch-master",
+            "title": "Omega Speedmaster Moonwatch Master",
+            "price": 7800,
+            "quantity": 8,
+            "featured": false,
+            "badge": "Iconic Heritage"
+          },
+          {
+            "slug": "burberry-kensington-cashmere-trench",
+            "title": "Burberry Kensington Cashmere Trench Coat",
+            "price": 3450,
+            "quantity": 6,
+            "featured": true,
+            "badge": "Heritage Icon"
+          },
+          {
+            "slug": "cartier-panthere-18k-gold-watch",
+            "title": "Cartier Panthère 18K Yellow Gold Watch",
+            "price": 26800,
+            "quantity": 4,
+            "featured": false,
+            "badge": "Jewelry Watch"
+          },
+          {
+            "slug": "ralph-lauren-purple-label-cashmere-polo",
+            "title": "Ralph Lauren Purple Label Cashmere Polo",
+            "price": 980,
+            "quantity": 14,
+            "featured": false,
+            "badge": "Purple Label"
+          },
+          {
+            "slug": "louis-vuitton-keepall-50-eclipse",
+            "title": "Louis Vuitton Keepall 50 Monogram Eclipse",
+            "price": 2790,
+            "quantity": 8,
+            "featured": false,
+            "badge": "Travel Icon"
+          },
+          {
+            "slug": "dior-bar-pleated-silk-midi-dress",
+            "title": "Dior Bar Silhouette Pleated Silk Midi Dress",
+            "price": 4200,
+            "quantity": 5,
+            "featured": false,
+            "badge": "Paris Runway"
+          },
+          {
+            "slug": "jimmy-choo-saeda-crystal-ankle-heels",
+            "title": "Jimmy Choo Saeda Crystal-Ankle Satin Heels",
+            "price": 1095,
+            "quantity": 8,
+            "featured": false,
+            "badge": "Bridal & Gala"
+          },
+          {
+            "slug": "tom-ford-oud-wood-private-blend",
+            "title": "Tom Ford Oud Wood Private Blend 100ml",
+            "price": 445,
+            "quantity": 20,
+            "featured": false,
+            "badge": "Private Blend"
+          },
+          {
+            "slug": "prada-renylon-poplin-overshirt",
+            "title": "Prada Re-Nylon & Poplin Luxury Overshirt",
+            "price": 1350,
+            "quantity": 9,
+            "featured": false,
+            "badge": "Milan Runway"
+          },
+          {
+            "slug": "cartier-santos-titanium-sunglasses",
+            "title": "Cartier Santos Titanium & Gold Sunglasses",
+            "price": 1180,
+            "quantity": 11,
+            "featured": false,
+            "badge": "Cartier Eyewear"
+          },
+          {
+            "slug": "chanel-cashmere-pearl-button-cardigan",
+            "title": "Chanel Cashmere & Pearl-Button Cardigan",
+            "price": 3490,
+            "quantity": 6,
+            "featured": false,
+            "badge": "Rue Cambon"
+          },
+          {
+            "slug": "burberry-waterloo-long-cashmere-coat",
+            "title": "Burberry Waterloo Long Cashmere Coat",
+            "price": 3650,
+            "quantity": 5,
+            "featured": false,
+            "badge": "Winter Signature"
+          },
+          {
+            "slug": "zegna-oasi-cashmere-pleated-trousers",
+            "title": "Zegna Oasi Cashmere Pleated Trousers",
+            "price": 1290,
+            "quantity": 12,
+            "featured": false,
+            "badge": "Sartorial"
+          },
+          {
+            "slug": "gucci-horsebit-1953-loafers",
+            "title": "Gucci Horsebit 1953 Italian Loafers",
+            "price": 1050,
+            "quantity": 13,
+            "featured": false,
+            "badge": "Bestseller"
+          },
+          {
+            "slug": "saint-laurent-grain-de-poudre-trousers",
+            "title": "Saint Laurent Grain de Poudre Tailored Trousers",
+            "price": 1490,
+            "quantity": 10,
+            "featured": false,
+            "badge": "Le Smoking"
+          },
+          {
+            "slug": "bottega-veneta-jodie-intrecciato-clutch",
+            "title": "Bottega Veneta Jodie Intrecciato Clutch",
+            "price": 2850,
+            "quantity": 7,
+            "featured": false,
+            "badge": "Italian Craft"
+          },
+          {
+            "slug": "tom-ford-shelton-slim-wool-trousers",
+            "title": "Tom Ford Shelton Slim Wool Trousers",
+            "price": 1450,
+            "quantity": 10,
+            "featured": false,
+            "badge": "Bestseller"
+          },
+          {
+            "slug": "dior-silk-crepe-atelier-blouse",
+            "title": "Dior Silk Crêpe de Chine Atelier Blouse",
+            "price": 1750,
+            "quantity": 9,
+            "featured": false,
+            "badge": "New Arrival"
+          },
+          {
+            "slug": "tom-ford-atticus-cashmere-overcoat",
+            "title": "Tom Ford Atticus Double-Faced Cashmere Overcoat",
+            "price": 4950,
+            "quantity": 4,
+            "featured": false,
+            "badge": "Atelier Exclusive"
+          },
+          {
+            "slug": "gucci-gg-jacquard-silk-palazzo-pants",
+            "title": "Gucci GG Jacquard Silk Palazzo Pants",
+            "price": 1620,
+            "quantity": 8,
+            "featured": false,
+            "badge": "Resort Edit"
+          },
+          {
+            "slug": "zegna-torino-silk-wool-evening-suit",
+            "title": "Zegna Torino Silk-Wool Evening Suit",
+            "price": 4100,
+            "quantity": 7,
+            "featured": false,
+            "badge": "Milan Tailoring"
+          },
+          {
+            "slug": "prada-double-breasted-wool-atelier-coat",
+            "title": "Prada Double-Breasted Virgin Wool Atelier Coat",
+            "price": 3900,
+            "quantity": 6,
+            "featured": false,
+            "badge": "Milan Runway"
+          }
+        ],
+        "regions": [
+          {
+            "code": "IN",
+            "name": "India Flagship",
+            "city": "Ahmedabad",
+            "currency": "INR",
+            "fxRate": 84,
+            "taxType": "GST",
+            "taxRate": 18,
+            "taxBreakdown": "CGST 9% + SGST 9% / IGST 18%",
+            "hsnDefault": "9101 / 6203",
+            "storefrontUrl": "http://localhost:8000",
+            "active": true,
+            "sharePct": 44,
+            "dutyFreeThresholdUsd": 0
+          },
+          {
+            "code": "EU",
+            "name": "European Union",
+            "city": "Milan",
+            "currency": "EUR",
+            "fxRate": 0.92,
+            "taxType": "VAT",
+            "taxRate": 22,
+            "taxBreakdown": "Italy Standard IVA 22% (Reverse-charge B2B)",
+            "hsnDefault": "EU-CN 9101.21",
+            "storefrontUrl": "https://eu.vespera.luxury",
+            "active": true,
+            "sharePct": 22,
+            "dutyFreeThresholdUsd": 165
+          },
+          {
+            "code": "UK",
+            "name": "United Kingdom",
+            "city": "London",
+            "currency": "GBP",
+            "fxRate": 0.79,
+            "taxType": "VAT",
+            "taxRate": 20,
+            "taxBreakdown": "UK Standard VAT 20%",
+            "hsnDefault": "UK-HS 9101.21",
+            "storefrontUrl": "https://uk.vespera.luxury",
+            "active": true,
+            "sharePct": 14,
+            "dutyFreeThresholdUsd": 170
+          },
+          {
+            "code": "AE",
+            "name": "Middle East",
+            "city": "Dubai",
+            "currency": "AED",
+            "fxRate": 3.67,
+            "taxType": "VAT",
+            "taxRate": 5,
+            "taxBreakdown": "UAE Federal VAT 5%",
+            "hsnDefault": "GCC-9101",
+            "storefrontUrl": "https://me.vespera.luxury",
+            "active": true,
+            "sharePct": 12,
+            "dutyFreeThresholdUsd": 270
+          },
+          {
+            "code": "US",
+            "name": "North America",
+            "city": "New York",
+            "currency": "USD",
+            "fxRate": 1,
+            "taxType": "Sales Tax",
+            "taxRate": 8.875,
+            "taxBreakdown": "NY State 4% + NYC 4.5% + MCTD 0.375%",
+            "hsnDefault": "HTS 9101.21.80",
+            "storefrontUrl": "https://us.vespera.luxury",
+            "active": true,
+            "sharePct": 8,
+            "dutyFreeThresholdUsd": 800
+          }
+        ],
+        "workflows": [
+          {
+            "id": "wf_low_stock",
+            "name": "Low-Stock Restock Escalation",
+            "enabled": true,
+            "triggerType": "LOW_STOCK",
+            "threshold": 5,
+            "actionLabel": "Flag SKU & log WARN audit alert",
+            "executions": 1,
+            "lastTriggeredAt": "2026-12-23T09:03:00.860Z",
+            "createdAt": "2026-12-23T09:03:00.687Z"
+          },
+          {
+            "id": "wf_high_value_vip",
+            "name": "High-Value Armored Courier Upgrade",
+            "enabled": true,
+            "triggerType": "HIGH_VALUE_ORDER",
+            "threshold": 10000,
+            "actionLabel": "Route via Armored Vault & tag VIP White-Glove",
+            "executions": 0,
+            "lastTriggeredAt": null,
+            "createdAt": "2026-12-23T09:03:00.687Z"
+          },
+          {
+            "id": "wf_security_soc",
+            "name": "SOC Brute-Force Anomaly Alert",
+            "enabled": true,
+            "triggerType": "AUTH_ANOMALY",
+            "threshold": 2,
+            "actionLabel": "Escalate CRITICAL SOC alert & review IP",
+            "executions": 1,
+            "lastTriggeredAt": "2026-12-23T09:03:00.860Z",
+            "createdAt": "2026-12-23T09:03:00.687Z"
+          },
+          {
+            "id": "wf_sla_breach",
+            "name": "48h Fulfillment SLA Guard",
+            "enabled": true,
+            "triggerType": "STALE_ORDER",
+            "threshold": 48,
+            "actionLabel": "Highlight order in War Room escalation queue",
+            "executions": 0,
+            "lastTriggeredAt": null,
+            "createdAt": "2026-12-23T09:03:00.687Z"
+          }
+        ],
+        "warehouses": [
+          {
+            "id": "AMD-01",
+            "name": "Ahmedabad Flagship Vault",
+            "region": "IN",
+            "city": "Ahmedabad, India",
+            "courier": "Blue Dart Apex Armored",
+            "slaHours": 24,
+            "capacity": 180,
+            "occupied": 124,
+            "temperatureControl": "20°C / 45% RH",
+            "status": "OPERATIONAL"
+          },
+          {
+            "id": "MIL-02",
+            "name": "Milan Atelier Distribution",
+            "region": "EU",
+            "city": "Milan, Italy",
+            "courier": "DHL Express Luxe",
+            "slaHours": 36,
+            "capacity": 220,
+            "occupied": 148,
+            "temperatureControl": "19°C / 42% RH",
+            "status": "OPERATIONAL"
+          },
+          {
+            "id": "LON-03",
+            "name": "London Mayfair Bonded Hub",
+            "region": "UK",
+            "city": "London, UK",
+            "courier": "Brink’s Global Services",
+            "slaHours": 24,
+            "capacity": 120,
+            "occupied": 74,
+            "temperatureControl": "19°C / 44% RH",
+            "status": "OPERATIONAL"
+          },
+          {
+            "id": "DXB-04",
+            "name": "Dubai DIFC Freezone Vault",
+            "region": "AE",
+            "city": "Dubai, UAE",
+            "courier": "FedEx Custom Critical",
+            "slaHours": 18,
+            "capacity": 150,
+            "occupied": 88,
+            "temperatureControl": "21°C / 40% RH",
+            "status": "OPERATIONAL"
+          }
+        ]
+      }
+    },
+    {
+      "id": "snap_mxzwy9s0_7vmgg",
+      "label": "War Room Safety Snapshot",
+      "createdAt": "2026-12-23T09:11:30.048Z",
+      "actorEmail": "atelier@vespera.luxury",
+      "productCount": 29,
+      "regionCount": 5,
+      "workflowCount": 4,
+      "data": {
+        "products": [
+          {
+            "slug": "rolex-cosmograph-daytona-everose",
+            "title": "Rolex Cosmograph Daytona Everose",
+            "price": 38500,
+            "quantity": 3,
+            "featured": true,
+            "badge": "Rolex Flagship"
+          },
+          {
+            "slug": "valentino-sculpted-silk-cady-evening-gown",
+            "title": "Valentino V-Logo Crepe Couture Dress",
+            "price": 4650,
+            "quantity": 4,
+            "featured": true,
+            "badge": "Haute Couture Edit"
+          },
+          {
+            "slug": "christian-louboutin-so-kate-100-pumps",
+            "title": "Christian Louboutin So Kate 100 Pumps",
+            "price": 895,
+            "quantity": 10,
+            "featured": true,
+            "badge": "Iconic Red Sole"
+          },
+          {
+            "slug": "hermes-birkin-30-togo-noir",
+            "title": "Hermès Birkin 30 Togo Leather Noir",
+            "price": 24500,
+            "quantity": 2,
+            "featured": true,
+            "badge": "Collector Vault"
+          },
+          {
+            "slug": "patek-philippe-nautilus-rose-gold",
+            "title": "Patek Philippe Nautilus Rose Gold",
+            "price": 94000,
+            "quantity": 2,
+            "featured": true,
+            "badge": "Haute Horlogerie"
+          },
+          {
+            "slug": "tom-ford-oconnor-silk-lapel-tuxedo",
+            "title": "Tom Ford O’Connor Silk-Lapel Tuxedo",
+            "price": 5800,
+            "quantity": 5,
+            "featured": true,
+            "badge": "Black-Tie Icon"
+          },
+          {
+            "slug": "berluti-alessandro-wholecut-oxfords",
+            "title": "Berluti Alessandro Wholecut Venezia Oxfords",
+            "price": 2350,
+            "quantity": 7,
+            "featured": true,
+            "badge": "Paris Bespoke"
+          },
+          {
+            "slug": "omega-speedmaster-moonwatch-master",
+            "title": "Omega Speedmaster Moonwatch Master",
+            "price": 7800,
+            "quantity": 8,
+            "featured": false,
+            "badge": "Iconic Heritage"
+          },
+          {
+            "slug": "burberry-kensington-cashmere-trench",
+            "title": "Burberry Kensington Cashmere Trench Coat",
+            "price": 3450,
+            "quantity": 6,
+            "featured": true,
+            "badge": "Heritage Icon"
+          },
+          {
+            "slug": "cartier-panthere-18k-gold-watch",
+            "title": "Cartier Panthère 18K Yellow Gold Watch",
+            "price": 26800,
+            "quantity": 4,
+            "featured": false,
+            "badge": "Jewelry Watch"
+          },
+          {
+            "slug": "ralph-lauren-purple-label-cashmere-polo",
+            "title": "Ralph Lauren Purple Label Cashmere Polo",
+            "price": 980,
+            "quantity": 14,
+            "featured": false,
+            "badge": "Purple Label"
+          },
+          {
+            "slug": "louis-vuitton-keepall-50-eclipse",
+            "title": "Louis Vuitton Keepall 50 Monogram Eclipse",
+            "price": 2790,
+            "quantity": 8,
+            "featured": false,
+            "badge": "Travel Icon"
+          },
+          {
+            "slug": "dior-bar-pleated-silk-midi-dress",
+            "title": "Dior Bar Silhouette Pleated Silk Midi Dress",
+            "price": 4200,
+            "quantity": 5,
+            "featured": false,
+            "badge": "Paris Runway"
+          },
+          {
+            "slug": "jimmy-choo-saeda-crystal-ankle-heels",
+            "title": "Jimmy Choo Saeda Crystal-Ankle Satin Heels",
+            "price": 1095,
+            "quantity": 8,
+            "featured": false,
+            "badge": "Bridal & Gala"
+          },
+          {
+            "slug": "tom-ford-oud-wood-private-blend",
+            "title": "Tom Ford Oud Wood Private Blend 100ml",
+            "price": 445,
+            "quantity": 20,
+            "featured": false,
+            "badge": "Private Blend"
+          },
+          {
+            "slug": "prada-renylon-poplin-overshirt",
+            "title": "Prada Re-Nylon & Poplin Luxury Overshirt",
+            "price": 1350,
+            "quantity": 9,
+            "featured": false,
+            "badge": "Milan Runway"
+          },
+          {
+            "slug": "cartier-santos-titanium-sunglasses",
+            "title": "Cartier Santos Titanium & Gold Sunglasses",
+            "price": 1180,
+            "quantity": 11,
+            "featured": false,
+            "badge": "Cartier Eyewear"
+          },
+          {
+            "slug": "chanel-cashmere-pearl-button-cardigan",
+            "title": "Chanel Cashmere & Pearl-Button Cardigan",
+            "price": 3490,
+            "quantity": 6,
+            "featured": false,
+            "badge": "Rue Cambon"
+          },
+          {
+            "slug": "burberry-waterloo-long-cashmere-coat",
+            "title": "Burberry Waterloo Long Cashmere Coat",
+            "price": 3650,
+            "quantity": 5,
+            "featured": false,
+            "badge": "Winter Signature"
+          },
+          {
+            "slug": "zegna-oasi-cashmere-pleated-trousers",
+            "title": "Zegna Oasi Cashmere Pleated Trousers",
+            "price": 1290,
+            "quantity": 12,
+            "featured": false,
+            "badge": "Sartorial"
+          },
+          {
+            "slug": "gucci-horsebit-1953-loafers",
+            "title": "Gucci Horsebit 1953 Italian Loafers",
+            "price": 1050,
+            "quantity": 13,
+            "featured": false,
+            "badge": "Bestseller"
+          },
+          {
+            "slug": "saint-laurent-grain-de-poudre-trousers",
+            "title": "Saint Laurent Grain de Poudre Tailored Trousers",
+            "price": 1490,
+            "quantity": 10,
+            "featured": false,
+            "badge": "Le Smoking"
+          },
+          {
+            "slug": "bottega-veneta-jodie-intrecciato-clutch",
+            "title": "Bottega Veneta Jodie Intrecciato Clutch",
+            "price": 2850,
+            "quantity": 7,
+            "featured": false,
+            "badge": "Italian Craft"
+          },
+          {
+            "slug": "tom-ford-shelton-slim-wool-trousers",
+            "title": "Tom Ford Shelton Slim Wool Trousers",
+            "price": 1450,
+            "quantity": 10,
+            "featured": false,
+            "badge": "Bestseller"
+          },
+          {
+            "slug": "dior-silk-crepe-atelier-blouse",
+            "title": "Dior Silk Crêpe de Chine Atelier Blouse",
+            "price": 1750,
+            "quantity": 9,
+            "featured": false,
+            "badge": "New Arrival"
+          },
+          {
+            "slug": "tom-ford-atticus-cashmere-overcoat",
+            "title": "Tom Ford Atticus Double-Faced Cashmere Overcoat",
+            "price": 4950,
+            "quantity": 4,
+            "featured": false,
+            "badge": "Atelier Exclusive"
+          },
+          {
+            "slug": "gucci-gg-jacquard-silk-palazzo-pants",
+            "title": "Gucci GG Jacquard Silk Palazzo Pants",
+            "price": 1620,
+            "quantity": 8,
+            "featured": false,
+            "badge": "Resort Edit"
+          },
+          {
+            "slug": "zegna-torino-silk-wool-evening-suit",
+            "title": "Zegna Torino Silk-Wool Evening Suit",
+            "price": 4100,
+            "quantity": 7,
+            "featured": false,
+            "badge": "Milan Tailoring"
+          },
+          {
+            "slug": "prada-double-breasted-wool-atelier-coat",
+            "title": "Prada Double-Breasted Virgin Wool Atelier Coat",
+            "price": 3900,
+            "quantity": 6,
+            "featured": false,
+            "badge": "Milan Runway"
+          }
+        ],
+        "regions": [
+          {
+            "code": "IN",
+            "name": "India Flagship",
+            "city": "Ahmedabad",
+            "currency": "INR",
+            "fxRate": 84,
+            "taxType": "GST",
+            "taxRate": 18,
+            "taxBreakdown": "CGST 9% + SGST 9% / IGST 18%",
+            "hsnDefault": "9101 / 6203",
+            "storefrontUrl": "http://localhost:8000",
+            "active": true,
+            "sharePct": 44,
+            "dutyFreeThresholdUsd": 0
+          },
+          {
+            "code": "EU",
+            "name": "European Union",
+            "city": "Milan",
+            "currency": "EUR",
+            "fxRate": 0.92,
+            "taxType": "VAT",
+            "taxRate": 22,
+            "taxBreakdown": "Italy Standard IVA 22% (Reverse-charge B2B)",
+            "hsnDefault": "EU-CN 9101.21",
+            "storefrontUrl": "https://eu.vespera.luxury",
+            "active": true,
+            "sharePct": 22,
+            "dutyFreeThresholdUsd": 165
+          },
+          {
+            "code": "UK",
+            "name": "United Kingdom",
+            "city": "London",
+            "currency": "GBP",
+            "fxRate": 0.79,
+            "taxType": "VAT",
+            "taxRate": 20,
+            "taxBreakdown": "UK Standard VAT 20%",
+            "hsnDefault": "UK-HS 9101.21",
+            "storefrontUrl": "https://uk.vespera.luxury",
+            "active": true,
+            "sharePct": 14,
+            "dutyFreeThresholdUsd": 170
+          },
+          {
+            "code": "AE",
+            "name": "Middle East",
+            "city": "Dubai",
+            "currency": "AED",
+            "fxRate": 3.67,
+            "taxType": "VAT",
+            "taxRate": 5,
+            "taxBreakdown": "UAE Federal VAT 5%",
+            "hsnDefault": "GCC-9101",
+            "storefrontUrl": "https://me.vespera.luxury",
+            "active": true,
+            "sharePct": 12,
+            "dutyFreeThresholdUsd": 270
+          },
+          {
+            "code": "US",
+            "name": "North America",
+            "city": "New York",
+            "currency": "USD",
+            "fxRate": 1,
+            "taxType": "Sales Tax",
+            "taxRate": 8.875,
+            "taxBreakdown": "NY State 4% + NYC 4.5% + MCTD 0.375%",
+            "hsnDefault": "HTS 9101.21.80",
+            "storefrontUrl": "https://us.vespera.luxury",
+            "active": true,
+            "sharePct": 8,
+            "dutyFreeThresholdUsd": 800
+          }
+        ],
+        "workflows": [
+          {
+            "id": "wf_low_stock",
+            "name": "Low-Stock Restock Escalation",
+            "enabled": true,
+            "triggerType": "LOW_STOCK",
+            "threshold": 5,
+            "actionLabel": "Flag SKU & log WARN audit alert",
+            "executions": 1,
+            "lastTriggeredAt": "2026-12-23T09:03:00.860Z",
+            "createdAt": "2026-12-23T09:03:00.687Z"
+          },
+          {
+            "id": "wf_high_value_vip",
+            "name": "High-Value Armored Courier Upgrade",
+            "enabled": true,
+            "triggerType": "HIGH_VALUE_ORDER",
+            "threshold": 10000,
+            "actionLabel": "Route via Armored Vault & tag VIP White-Glove",
+            "executions": 0,
+            "lastTriggeredAt": null,
+            "createdAt": "2026-12-23T09:03:00.687Z"
+          },
+          {
+            "id": "wf_security_soc",
+            "name": "SOC Brute-Force Anomaly Alert",
+            "enabled": true,
+            "triggerType": "AUTH_ANOMALY",
+            "threshold": 2,
+            "actionLabel": "Escalate CRITICAL SOC alert & review IP",
+            "executions": 1,
+            "lastTriggeredAt": "2026-12-23T09:03:00.860Z",
+            "createdAt": "2026-12-23T09:03:00.687Z"
+          },
+          {
+            "id": "wf_sla_breach",
+            "name": "48h Fulfillment SLA Guard",
+            "enabled": true,
+            "triggerType": "STALE_ORDER",
+            "threshold": 48,
+            "actionLabel": "Highlight order in War Room escalation queue",
+            "executions": 0,
+            "lastTriggeredAt": null,
+            "createdAt": "2026-12-23T09:03:00.687Z"
+          }
+        ],
+        "warehouses": [
+          {
+            "id": "AMD-01",
+            "name": "Ahmedabad Flagship Vault",
+            "region": "IN",
+            "city": "Ahmedabad, India",
+            "courier": "Blue Dart Apex Armored",
+            "slaHours": 24,
+            "capacity": 180,
+            "occupied": 124,
+            "temperatureControl": "20°C / 45% RH",
+            "status": "OPERATIONAL"
+          },
+          {
+            "id": "MIL-02",
+            "name": "Milan Atelier Distribution",
+            "region": "EU",
+            "city": "Milan, Italy",
+            "courier": "DHL Express Luxe",
+            "slaHours": 36,
+            "capacity": 220,
+            "occupied": 148,
+            "temperatureControl": "19°C / 42% RH",
+            "status": "OPERATIONAL"
+          },
+          {
+            "id": "LON-03",
+            "name": "London Mayfair Bonded Hub",
+            "region": "UK",
+            "city": "London, UK",
+            "courier": "Brink’s Global Services",
+            "slaHours": 24,
+            "capacity": 120,
+            "occupied": 74,
+            "temperatureControl": "19°C / 44% RH",
+            "status": "OPERATIONAL"
+          },
+          {
+            "id": "DXB-04",
+            "name": "Dubai DIFC Freezone Vault",
+            "region": "AE",
+            "city": "Dubai, UAE",
+            "courier": "FedEx Custom Critical",
+            "slaHours": 18,
+            "capacity": 150,
+            "occupied": 88,
+            "temperatureControl": "21°C / 40% RH",
+            "status": "OPERATIONAL"
+          }
+        ]
+      }
+    },
+    {
+      "id": "snap_mxzwncxr_lpeg0",
+      "label": "Pre-Bulk PIM: price_pct (1 SKUs)",
+      "createdAt": "2026-12-23T09:03:00.927Z",
+      "actorEmail": "atelier@vespera.luxury",
+      "productCount": 29,
+      "regionCount": 5,
+      "workflowCount": 4,
+      "data": {
+        "products": [
+          {
+            "slug": "rolex-cosmograph-daytona-everose",
+            "title": "Rolex Cosmograph Daytona Everose",
+            "price": 38500,
+            "quantity": 3,
+            "featured": true,
+            "badge": "Rolex Flagship"
+          },
+          {
+            "slug": "valentino-sculpted-silk-cady-evening-gown",
+            "title": "Valentino V-Logo Crepe Couture Dress",
+            "price": 4650,
+            "quantity": 4,
+            "featured": true,
+            "badge": "Haute Couture Edit"
+          },
+          {
+            "slug": "christian-louboutin-so-kate-100-pumps",
+            "title": "Christian Louboutin So Kate 100 Pumps",
+            "price": 895,
+            "quantity": 10,
+            "featured": true,
+            "badge": "Iconic Red Sole"
+          },
+          {
+            "slug": "hermes-birkin-30-togo-noir",
+            "title": "Hermès Birkin 30 Togo Leather Noir",
+            "price": 24500,
+            "quantity": 2,
+            "featured": true,
+            "badge": "Collector Vault"
+          },
+          {
+            "slug": "patek-philippe-nautilus-rose-gold",
+            "title": "Patek Philippe Nautilus Rose Gold",
+            "price": 94000,
+            "quantity": 2,
+            "featured": true,
+            "badge": "Haute Horlogerie"
+          },
+          {
+            "slug": "tom-ford-oconnor-silk-lapel-tuxedo",
+            "title": "Tom Ford O’Connor Silk-Lapel Tuxedo",
+            "price": 5800,
+            "quantity": 5,
+            "featured": true,
+            "badge": "Black-Tie Icon"
+          },
+          {
+            "slug": "berluti-alessandro-wholecut-oxfords",
+            "title": "Berluti Alessandro Wholecut Venezia Oxfords",
+            "price": 2350,
+            "quantity": 7,
+            "featured": true,
+            "badge": "Paris Bespoke"
+          },
+          {
+            "slug": "omega-speedmaster-moonwatch-master",
+            "title": "Omega Speedmaster Moonwatch Master",
+            "price": 7800,
+            "quantity": 8,
+            "featured": false,
+            "badge": "Iconic Heritage"
+          },
+          {
+            "slug": "burberry-kensington-cashmere-trench",
+            "title": "Burberry Kensington Cashmere Trench Coat",
+            "price": 3450,
+            "quantity": 6,
+            "featured": true,
+            "badge": "Heritage Icon"
+          },
+          {
+            "slug": "cartier-panthere-18k-gold-watch",
+            "title": "Cartier Panthère 18K Yellow Gold Watch",
+            "price": 26800,
+            "quantity": 4,
+            "featured": false,
+            "badge": "Jewelry Watch"
+          },
+          {
+            "slug": "ralph-lauren-purple-label-cashmere-polo",
+            "title": "Ralph Lauren Purple Label Cashmere Polo",
+            "price": 980,
+            "quantity": 14,
+            "featured": false,
+            "badge": "Purple Label"
+          },
+          {
+            "slug": "louis-vuitton-keepall-50-eclipse",
+            "title": "Louis Vuitton Keepall 50 Monogram Eclipse",
+            "price": 2790,
+            "quantity": 8,
+            "featured": false,
+            "badge": "Travel Icon"
+          },
+          {
+            "slug": "dior-bar-pleated-silk-midi-dress",
+            "title": "Dior Bar Silhouette Pleated Silk Midi Dress",
+            "price": 4200,
+            "quantity": 5,
+            "featured": false,
+            "badge": "Paris Runway"
+          },
+          {
+            "slug": "jimmy-choo-saeda-crystal-ankle-heels",
+            "title": "Jimmy Choo Saeda Crystal-Ankle Satin Heels",
+            "price": 1095,
+            "quantity": 8,
+            "featured": false,
+            "badge": "Bridal & Gala"
+          },
+          {
+            "slug": "tom-ford-oud-wood-private-blend",
+            "title": "Tom Ford Oud Wood Private Blend 100ml",
+            "price": 445,
+            "quantity": 20,
+            "featured": false,
+            "badge": "Private Blend"
+          },
+          {
+            "slug": "prada-renylon-poplin-overshirt",
+            "title": "Prada Re-Nylon & Poplin Luxury Overshirt",
+            "price": 1350,
+            "quantity": 9,
+            "featured": false,
+            "badge": "Milan Runway"
+          },
+          {
+            "slug": "cartier-santos-titanium-sunglasses",
+            "title": "Cartier Santos Titanium & Gold Sunglasses",
+            "price": 1180,
+            "quantity": 11,
+            "featured": false,
+            "badge": "Cartier Eyewear"
+          },
+          {
+            "slug": "chanel-cashmere-pearl-button-cardigan",
+            "title": "Chanel Cashmere & Pearl-Button Cardigan",
+            "price": 3490,
+            "quantity": 6,
+            "featured": false,
+            "badge": "Rue Cambon"
+          },
+          {
+            "slug": "burberry-waterloo-long-cashmere-coat",
+            "title": "Burberry Waterloo Long Cashmere Coat",
+            "price": 3650,
+            "quantity": 5,
+            "featured": false,
+            "badge": "Winter Signature"
+          },
+          {
+            "slug": "zegna-oasi-cashmere-pleated-trousers",
+            "title": "Zegna Oasi Cashmere Pleated Trousers",
+            "price": 1290,
+            "quantity": 12,
+            "featured": false,
+            "badge": "Sartorial"
+          },
+          {
+            "slug": "gucci-horsebit-1953-loafers",
+            "title": "Gucci Horsebit 1953 Italian Loafers",
+            "price": 1050,
+            "quantity": 13,
+            "featured": false,
+            "badge": "Bestseller"
+          },
+          {
+            "slug": "saint-laurent-grain-de-poudre-trousers",
+            "title": "Saint Laurent Grain de Poudre Tailored Trousers",
+            "price": 1490,
+            "quantity": 10,
+            "featured": false,
+            "badge": "Le Smoking"
+          },
+          {
+            "slug": "bottega-veneta-jodie-intrecciato-clutch",
+            "title": "Bottega Veneta Jodie Intrecciato Clutch",
+            "price": 2850,
+            "quantity": 7,
+            "featured": false,
+            "badge": "Italian Craft"
+          },
+          {
+            "slug": "tom-ford-shelton-slim-wool-trousers",
+            "title": "Tom Ford Shelton Slim Wool Trousers",
+            "price": 1450,
+            "quantity": 10,
+            "featured": false,
+            "badge": "Bestseller"
+          },
+          {
+            "slug": "dior-silk-crepe-atelier-blouse",
+            "title": "Dior Silk Crêpe de Chine Atelier Blouse",
+            "price": 1750,
+            "quantity": 9,
+            "featured": false,
+            "badge": "New Arrival"
+          },
+          {
+            "slug": "tom-ford-atticus-cashmere-overcoat",
+            "title": "Tom Ford Atticus Double-Faced Cashmere Overcoat",
+            "price": 4950,
+            "quantity": 4,
+            "featured": false,
+            "badge": "Atelier Exclusive"
+          },
+          {
+            "slug": "gucci-gg-jacquard-silk-palazzo-pants",
+            "title": "Gucci GG Jacquard Silk Palazzo Pants",
+            "price": 1620,
+            "quantity": 8,
+            "featured": false,
+            "badge": "Resort Edit"
+          },
+          {
+            "slug": "zegna-torino-silk-wool-evening-suit",
+            "title": "Zegna Torino Silk-Wool Evening Suit",
+            "price": 4100,
+            "quantity": 7,
+            "featured": false,
+            "badge": "Milan Tailoring"
+          },
+          {
+            "slug": "prada-double-breasted-wool-atelier-coat",
+            "title": "Prada Double-Breasted Virgin Wool Atelier Coat",
+            "price": 3900,
+            "quantity": 6,
+            "featured": false,
+            "badge": "Milan Runway"
+          }
+        ],
+        "regions": [
+          {
+            "code": "IN",
+            "name": "India Flagship",
+            "city": "Ahmedabad",
+            "currency": "INR",
+            "fxRate": 84,
+            "taxType": "GST",
+            "taxRate": 18,
+            "taxBreakdown": "CGST 9% + SGST 9% / IGST 18%",
+            "hsnDefault": "9101 / 6203",
+            "storefrontUrl": "http://localhost:8000",
+            "active": true,
+            "sharePct": 44,
+            "dutyFreeThresholdUsd": 0
+          },
+          {
+            "code": "EU",
+            "name": "European Union",
+            "city": "Milan",
+            "currency": "EUR",
+            "fxRate": 0.92,
+            "taxType": "VAT",
+            "taxRate": 22,
+            "taxBreakdown": "Italy Standard IVA 22% (Reverse-charge B2B)",
+            "hsnDefault": "EU-CN 9101.21",
+            "storefrontUrl": "https://eu.vespera.luxury",
+            "active": true,
+            "sharePct": 22,
+            "dutyFreeThresholdUsd": 165
+          },
+          {
+            "code": "UK",
+            "name": "United Kingdom",
+            "city": "London",
+            "currency": "GBP",
+            "fxRate": 0.79,
+            "taxType": "VAT",
+            "taxRate": 20,
+            "taxBreakdown": "UK Standard VAT 20%",
+            "hsnDefault": "UK-HS 9101.21",
+            "storefrontUrl": "https://uk.vespera.luxury",
+            "active": true,
+            "sharePct": 14,
+            "dutyFreeThresholdUsd": 170
+          },
+          {
+            "code": "AE",
+            "name": "Middle East",
+            "city": "Dubai",
+            "currency": "AED",
+            "fxRate": 3.67,
+            "taxType": "VAT",
+            "taxRate": 5,
+            "taxBreakdown": "UAE Federal VAT 5%",
+            "hsnDefault": "GCC-9101",
+            "storefrontUrl": "https://me.vespera.luxury",
+            "active": true,
+            "sharePct": 12,
+            "dutyFreeThresholdUsd": 270
+          },
+          {
+            "code": "US",
+            "name": "North America",
+            "city": "New York",
+            "currency": "USD",
+            "fxRate": 1,
+            "taxType": "Sales Tax",
+            "taxRate": 8.875,
+            "taxBreakdown": "NY State 4% + NYC 4.5% + MCTD 0.375%",
+            "hsnDefault": "HTS 9101.21.80",
+            "storefrontUrl": "https://us.vespera.luxury",
+            "active": true,
+            "sharePct": 8,
+            "dutyFreeThresholdUsd": 800
+          }
+        ],
+        "workflows": [
+          {
+            "id": "wf_low_stock",
+            "name": "Low-Stock Restock Escalation",
+            "enabled": true,
+            "triggerType": "LOW_STOCK",
+            "threshold": 5,
+            "actionLabel": "Flag SKU & log WARN audit alert",
+            "executions": 1,
+            "lastTriggeredAt": "2026-12-23T09:03:00.860Z",
+            "createdAt": "2026-12-23T09:03:00.687Z"
+          },
+          {
+            "id": "wf_high_value_vip",
+            "name": "High-Value Armored Courier Upgrade",
+            "enabled": true,
+            "triggerType": "HIGH_VALUE_ORDER",
+            "threshold": 10000,
+            "actionLabel": "Route via Armored Vault & tag VIP White-Glove",
+            "executions": 0,
+            "lastTriggeredAt": null,
+            "createdAt": "2026-12-23T09:03:00.687Z"
+          },
+          {
+            "id": "wf_security_soc",
+            "name": "SOC Brute-Force Anomaly Alert",
+            "enabled": true,
+            "triggerType": "AUTH_ANOMALY",
+            "threshold": 2,
+            "actionLabel": "Escalate CRITICAL SOC alert & review IP",
+            "executions": 1,
+            "lastTriggeredAt": "2026-12-23T09:03:00.860Z",
+            "createdAt": "2026-12-23T09:03:00.687Z"
+          },
+          {
+            "id": "wf_sla_breach",
+            "name": "48h Fulfillment SLA Guard",
+            "enabled": true,
+            "triggerType": "STALE_ORDER",
+            "threshold": 48,
+            "actionLabel": "Highlight order in War Room escalation queue",
+            "executions": 0,
+            "lastTriggeredAt": null,
+            "createdAt": "2026-12-23T09:03:00.687Z"
+          }
+        ],
+        "warehouses": [
+          {
+            "id": "AMD-01",
+            "name": "Ahmedabad Flagship Vault",
+            "region": "IN",
+            "city": "Ahmedabad, India",
+            "courier": "Blue Dart Apex Armored",
+            "slaHours": 24,
+            "capacity": 180,
+            "occupied": 124,
+            "temperatureControl": "20°C / 45% RH",
+            "status": "OPERATIONAL"
+          },
+          {
+            "id": "MIL-02",
+            "name": "Milan Atelier Distribution",
+            "region": "EU",
+            "city": "Milan, Italy",
+            "courier": "DHL Express Luxe",
+            "slaHours": 36,
+            "capacity": 220,
+            "occupied": 148,
+            "temperatureControl": "19°C / 42% RH",
+            "status": "OPERATIONAL"
+          },
+          {
+            "id": "LON-03",
+            "name": "London Mayfair Bonded Hub",
+            "region": "UK",
+            "city": "London, UK",
+            "courier": "Brink’s Global Services",
+            "slaHours": 24,
+            "capacity": 120,
+            "occupied": 74,
+            "temperatureControl": "19°C / 44% RH",
+            "status": "OPERATIONAL"
+          },
+          {
+            "id": "DXB-04",
+            "name": "Dubai DIFC Freezone Vault",
+            "region": "AE",
+            "city": "Dubai, UAE",
+            "courier": "FedEx Custom Critical",
+            "slaHours": 18,
+            "capacity": 150,
+            "occupied": 88,
+            "temperatureControl": "21°C / 40% RH",
+            "status": "OPERATIONAL"
+          }
+        ]
+      }
+    }
+  ]
+}
